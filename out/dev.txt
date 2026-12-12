@@ -1,0 +1,60 @@
+IMO 200 {'itemsPerPage': 36, 'totalItems': 75, 'totalPages': 3, 'currentPage': 1} 37 420000 https://www.imovirtual.com/pt/resultados/comprar/apartamento/setubal/almada/costa-da-caparica?priceMax=420000
+IMO 200 {'itemsPerPage': 72, 'totalItems': 27, 'totalPages': 1, 'currentPage': 1} 28 420000 https://www.imovirtual.com/pt/resultados/comprar/apartamento/setubal/almada/costa-da-caparica?priceMax=420000&roomsNumber=%5BTHREE%2CFOUR%2CFIVE%5D&limit=72
+IMO 200 {'itemsPerPage': 72, 'totalItems': 53, 'totalPages': 1, 'currentPage': 1} 54 415000 https://www.imovirtual.com/pt/resultados/comprar/apartamento/setubal/almada/caparica-e-trafaria?priceMax=420000&roomsNumber=%5BTHREE%2CFOUR%2CFIVE%5D&limit=72
+IMODETAIL {"id": "orn:imovirtualpt2:location:setubal/almada/costa-da-caparica/santo-antonio", "coordinates": {"latitude": 38.64845, "longitude": -9.23229, "__typename": "Coordinates"}, "mapDetails": {"radius": 100, "zoom": 12, "__typename": "MapDetails"}, "reverseGeocoding": {"locations": [{"id": "setubal", "locationLevel": "district", "name": "Setúbal", "fullName": "Setúbal", "fullNameItems": ["Setúbal"], "parentIds": [], "__typename": "BasicLocationObject"}, {"id": "setubal/almada", "locationLevel": "council", "name": "Almada", "fullName": "Almada, Setúbal", "fullNameItems": ["Almada", "Setúbal"], "parentIds": ["setubal"], "__typename": "BasicLocationObject"}, {"id": "setubal/almada/costa-da-caparica", "locationLevel": "parish", "name": "Costa da Caparica", "fullName": "Costa da Caparica, Almada, 
+SC 500 None 0 0 https://supercasa.pt/comprar-apartamentos/almada/costa-da-caparica/com-t2,t3,t4,preco-max-420000
+SC 500 None 0 0 https://supercasa.pt/comprar-casas/almada/costa-da-caparica/com-t2,t3,t4,preco-max-420000
+SC 500 None 0 0 https://supercasa.pt/comprar-apartamentos/almada/costa-da-caparica/com-t2,t3,t4
+SC 500 None 0 0 https://supercasa.pt/comprar-apartamentos/almada/caparica-e-trafaria/com-t2,t3,t4
+SCDET latitude None
+SCDET "lat" None
+SCDET Latitude None
+SCDET data-lat None
+SCDET geo None
+SAPO 500 None https://casa.sapo.pt/comprar-apartamentos/costa-da-caparica-almada/
+SAPO 500 None https://casa.sapo.pt/comprar-apartamentos/almada/costa-da-caparica/
+SAPO 500 None https://casa.sapo.pt/comprar-apartamentos/t2-ate-t4/almada/
+SAPO 500 None https://casa.sapo.pt/comprar-apartamentos/almada/?lp=420000
+SAPO 500 None https://casa.sapo.pt/comprar-apartamentos/ate-420000-euros/almada/
+SAPO 500 None https://casa.sapo.pt/comprar-apartamentos/t2/almada/
+REMAX 200 127 100
+REMAXKEYS ['accessibleLeasing', 'address', 'agentID', 'apartmentNumber', 'areaAutocomplete', 'autocompleteListingTitle', 'bankAppraisalDate', 'buildingDevelopmentID', 'buildingDevelopmentName', 'builtArea', 'builtAreaDisplay', 'businessTypeID', 'conservationStatusID', 'constructionYear', 'contractDate', 'coordinates', 'country', 'countryID', 'descriptionTags', 'descriptions', 'doorNumber', 'dreamHouseProject', 'efficiencyOrder', 'electricCarsCharging', 'elevator', 'emissionEfficiencyLevelID', 'energeticSpecification', 'energyEfficiencyLevelID', 'entity', 'exteriorPrivateArea', 'floorAsNumber', 'floorID', 'floorPlanPath', 'garage', 'garageSpots', 'garageTypeID', 'hasCampaign', 'hasFloorPlan', 'hasMultimedia', 'hasOwnerAvailability', 'hasPrivateAddress', 'hasVTour', 'hasVideo', 'hasWhatsAppChatLink', 'id', 'isActive', 'isBankAppraisalIncluded', 'isExactAddress', 'isExclusive', 'isGreatOpportunity', 'isLifeEstate', 'isMultipleProposal', 'isOnline', 'isOpportunity', 'isPublished', 'isSold', 'isSpecial', 'isSpecialExclusive', 'languageID', 'lastPriceReductionDate', 'lastPublishingStatus', 'latitude', 'legalComponentText', 'legalEnergyEstimatedCostText', 'legalEnergyLevelText', 'licenseNumberInfo', 'listingAttributesIds', 'listingCategoryID', 'listingClassID', 'listingMapPictureAltUrl', 'listingMapPictureUrl', 'listingPictureUrl', 'listingPictures', 'listingPrice', 'listingRooms', 'listingStatusID', 'listingSubTypeID', 'listingTitle', 'listingTypeID', 'listingVideos', 'livingArea', 'livingAreaDisplay', 'localZone', 'locationTypeID', 'longitude', 'lotSize', 'lotSizeDisplay', 'marketDays', 'marketStatusID', 'masterID', 'modified', 'modifiedOnUtc', 'nearRegions', 'numberOfBathrooms', 'numberOfBedrooms', 'numberOfWC', 'officeAddress', 'officeCellPhone', 'officeID', 'officeName', 'officeNumber', 'officePhoneNumber', 'officePictureURL', 'officePublicName', 'ownerAvailability', 'ownerPageId', 'parking', 'previousListingTitle', 'previousPrice', 'priceReductionPercentageValue', 'privatePrice', 'publicAddress', 'publishDate', 'publishedModifiedOn', 'publishingStatus', 'region1ID', 'region2ID', 'region3ID', 'region4ID', 'regionName1', 'regionName2', 'regionName3', 'regionName4', 'regionSearch2', 'regionSearch3', 'regionSearch4', 'rentalPriceGranularityID', 'soldDate', 'teamID', 'totalArea', 'totalAreaDisplay', 'totalRooms', 'typologyID', 'userAgencyAddress', 'userAgencyEnterpriseName', 'userAgencyLicenseNumber', 'userAgencyName', 'userAgencyPhoneNumber', 'userAgencyZipCode', 'userCellPhone', 'userCellPhoneTrimmed', 'userDirectNumber', 'userEmail', 'userID', 'userName', 'userPictureURL', 'userPublicName', 'userTeamName', 'vTourLink', 'whatsAppChatIntroId', 'whatsAppChatLink', 'withMaxFinanceConnection', 'zipCode']
+REMAXEX {'id': 7275558, 'listingTitle': '123021038-63', 'descriptionTags': 'venda-apartamento-t2-almada-caparica-e-trafaria', 'listingPrice': 350000.0, 'typologyID': 5, 'numberOfBedrooms': 2, 'totalArea': 127.0, 'livingArea': 127.0, 'latitude': 38.64341184056844, 'longitude': -9.20926520341634, 'address': 'Rua João Silva Marques, ', 'regionName3': 'Caparica e Trafaria', 'listingTypeID': 1, 'listingPictures': ['listings/12302/7275558/3296aa8a-cdc5-4a22-88c6-f9b9dcf68632.jpg', 'listings/12302/7275558/f79303d2-742f-4470-9258-9d8ae67a8e19.jpg', 'listings/12302/7275558/3c82efd7-53e9-46c6-81e6-0fb4a916cef4.jpg', 'listings/12302/7275558/3d022038-1cef-4fea-a139-1ddd34157d2b.jpg', 'listings/12302/7275558/0c065b88-79b6-4d62-864b-478b55e2245e.jpg', 'listings/12302/7275558/2186b525-2d8c-41f4-b5c6-9ebd658deb92.jpg', 'listings/12302/7275558/90fbc93d-33db-43fa-83d4-41ae52ecc236.jpg', 'listings/12302/7275558/c958b3d7-54ef-42ab-a32b-42c47ada6945.jpg', 'listings/12302/7275558/f432ced7-48e4-42c6-b8ce-5dcfcaede18e.jpg', 'listings/12302/7275558/dc8baeaf-eda8-4b6a-83ad-2f155209197f.jpg', 'listings/12302/7275558/d116860b-fd7a-42eb-a9d5-d51c83963335.jpg', 'listings/12302/7275558/5879e256-c401-45fe-ad56-acae49275a80.jpg', 'listings/12302/7275558/0759f864-300e-4935-901b-4a6603a1b835.jpg', 'listings/12302/7275558/759e3084-522e-4bc5-96a2-9acd3733f2a4.jpg', 'listings/12302/7275558/ec32ab1a-e0c9-4cb4-b518-7ac6933cc9dc.jpg', 'listings/12302/7275558/0ffaf028-199a-4bbe-b20a-c8a86ef6307c.jpg', 'listings/12302/7275558/4a07c048-36bd-44dc-bb10-030720fe3c4e.jpg', 'listings/12302/7275558/78d3295e-674f-48fa-8327-b41c9cce0b90.jpg', 'listings/12302/7275558/a912bd3a-7f21-435c-9c66-b3c0bedea084.jpg', 'listings/12302/7275558/47226850-aed2-4e17-a5b5-a6fa3534bcd9.jpg', 'listings/12302/7275558/387955ef-4ea7-4106-849c-f83275e27ac8.jpg', 'listings/12302/7275558/717be12c-4c90-4426-93ea-a9986f5f2ce6.jpg', 'listings/12302/7275558/bd953902-8bfb-4dbb-a7c2-11c92cf6bff8.jpg', 'listings/12302/7275558/33a5c049-77d1-4c0d-94ee-2bc4b9273462.jpg', 'listings/12302/7275558/f48d94a5-7ba3-47e4-8206-1e678be5ddff.jpg', 'listings/12302/7275558/f3c895bf-e845-49d2-a9db-08b3507c4164.jpg', 'listings/12302/7275558/5b02e18a-8b48-47cb-9806-bc85c967427b.jpg'], 'officeName': 'RE/MAX Summit', 'publishDate': '2026-12-11T16:31:10.77'}
+ERA scripts 13
+ERAKEYS ['action', 'advancedFilters', 'advancedFiltersView', 'agency', 'allownotifications', 'autoSearch', 'bounds', 'businessTypeId', 'businessTypes', 'center', 'contactModal', 'count', 'createAlert', 'detail', 'drawingMode', 'emptyLocation', 'eraBenefits', 'error', 'exactLocation', 'filter', 'floor', 'formData', 'frequency', 'gestureHandling', 'grossArea', 'hasAdvancedFilters', 'hasChangedFilters', 'hiddenResults', 'hideCardAlert', 'isDevelopment', 'isEdit', 'isFreeAdProperty', 'isOpen', 'isResidential', 'isScrollingUp', 'landArea', 'language', 'lastContactInfo', 'list', 'listItems', 'listLoaded', 'listTotal', 'listValues', 'loading', 'locationId', 'mapLoaded', 'mapMarkers', 'mapModal', 'mapProps', 'mapTypeId', 'mapValues', 'mapView', 'marker', 'markers', 'markersLoaded', 'markersTotal', 'name', 'netArea', 'noUtm', 'nonResidential', 'null', 'onlyDevelopments', 'open', 'order', 'otherFeatures', 'owner', 'page', 'pages', 'parking', 'popupAlert', 'previousScrollPosition', 'propertiesTypeId', 'propertyId', 'propertyRef', 'propertyState', 'propertyTotal', 'propertyTypes', 'realstate', 'referenceData', 'referenceDataLoading', 'rentPrice', 'requestInfoResponse', 'rooms', 'savedSearches', 'scrollingType', 'search', 'searchAreaAvailable', 'selectedMarker', 'sellPrice', 'shape', 'shouldCreateAlert', 'shouldFitBounds', 'shouldUpdateCards', 'show', 'subleasePrice', 'text', 'totalFilters', 'translateOffset', 'userData', 'userIsLogged', 'userLocation', 'validatePropertyReference', 'value', 'yearOfConstruction', 'zoom']
+ERACOUNT {} 401 
+ERACOUNT {'districtId': '15'} 401 
+ERACOUNT {'district': '15'} 401 
+ERACOUNT {'districts': ['15']} 401 
+ERACOUNT {'countyId': '1503'} 401 
+ERACOUNT {'counties': ['1503']} 401 
+ERACOUNT {'localizations': ['15']} 401 
+ERACOUNT {'location': 'Costa da Caparica'} 401 
+ERACOUNT {'text': 'Costa da Caparica'} 401 
+KW ERR 403 <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Forbidden</title>
+
+        <style>
+            /*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}a{background-color:transparent}code{font-family:monospace,monospace;font-size:1em}[hidden]{display:none}html{font-family:system-ui,-apple-syste
+KW ERR 403 <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Forbidden</title>
+
+        <style>
+            /*! normalize.css v8.0.1 | MIT License | github.com/necolas/normalize.css */html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}a{background-color:transparent}code{font-family:monospace,monospace;font-size:1em}[hidden]{display:none}html{font-family:system-ui,-apple-syste
+C21 200 549
+C21DET ld+json None
+C21DET "rooms" None
+C21DET typology None
+C21DET area ncate" for=":R26mejttqjsmkq:-form-item"><span class="font-medium">Mensagem</span></label></div><textarea class="rounded-0 flex min-h-[108px] w-full border border-grey-200 px-3 py-2 text-sm placeholder:text-muted-foreground focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50 bg-white" name="message" placeholder="Mensagem" fieldType="textarea" id=":R26mejttqjsmkq:-form-item" a
+C21DET Tipologia None
+C21DET Área útil i class="body-xs border-b border-grey-200 pb-[6px] pt-2 flex gap-4"><p class="w-full text-grey-300">Área útil</p><p class="w-full font-bold">68<!-- --> m²</p></li><li class="body-xs border-b border-grey-200 pb-[6px] pt-2 flex gap-4"><p class="w-full text-grey-300">Área bruta</p><p class="w-full font-bold">71<!-- --> m²</p></li><li class="body-xs border-b border-grey-200 pb-[6px] pt-2 flex gap-4"><
