@@ -2,21 +2,35 @@ import math, re, time, json, os, requests
 
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 
+import random
+
 def session():
     s = requests.Session()
-    s.headers.update({'User-Agent': UA, 'Accept-Language': 'pt-PT,pt;q=0.9,en;q=0.8'})
+    s.headers.update({'User-Agent': UA, 'Accept-Language': 'pt-PT,pt;q=0.9,en;q=0.8',
+                      'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'})
+    s._last = 0.0
     return s
 
-def get(s, url, tries=3, **kw):
+def get(s, url, tries=4, gap=1.5, **kw):
+    """GET with a polite gap between requests and longer back-off when a site pushes back."""
+    last = None
     for i in range(tries):
+        wait = s._last + gap + random.random() - time.time()
+        if wait > 0:
+            time.sleep(wait)
         try:
             r = s.get(url, timeout=40, **kw)
+            s._last = time.time()
             if r.status_code == 200:
                 return r
             last = f'HTTP {r.status_code}'
+            if r.status_code == 404:
+                break
+            time.sleep((20 if r.status_code in (403, 429) else 4) * (i + 1))
         except Exception as e:
+            s._last = time.time()
             last = str(e)
-        time.sleep(2 + 3 * i)
+            time.sleep(4 * (i + 1))
     raise RuntimeError(f'GET {url} failed: {last}')
 
 def next_data(html):

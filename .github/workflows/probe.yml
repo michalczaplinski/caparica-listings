@@ -25,7 +25,7 @@ jobs:
         run: |
           python scraper/run.py 2>&1 | tee out/run1.log || true
           cp out/new.json out/new1.json || true
-          python scraper/run.py 2>&1 | tee out/run2.log || true
+          sleep 180; python scraper/run.py 2>&1 | tee out/run2.log || true
           python scraper/notify.py > out/issue2.md || echo "no new on run 2" > out/issue2.md
       - name: push dumps
         run: |

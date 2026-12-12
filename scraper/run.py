@@ -33,7 +33,8 @@ def config():
     raw = os.environ.get('SEARCH_CONFIG')
     cfg = json.loads(raw) if raw else load('config.json', None)
     if not cfg:
-        sys.exit('No SEARCH_CONFIG secret and no config.json')
+        print('No search criteria yet: add the SEARCH_CONFIG secret (see README). Nothing to do.')
+        sys.exit(0)
     return cfg
 
 

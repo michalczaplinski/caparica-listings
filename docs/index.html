@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flats near Costa da Caparica</title>
+<style>
+:root{--bg:#f7f6f3;--card:#fff;--text:#1d1d1b;--muted:#6b6a66;--line:#e3e1db;--accent:#0f6e8c;--new:#d9480f;--ok:#2b8a3e;--bad:#c92a2a}
+@media (prefers-color-scheme:dark){:root{--bg:#171716;--card:#222220;--text:#eceae5;--muted:#a3a19b;--line:#34332f;--accent:#5bb8d6;--new:#ff8c42;--ok:#69db7c;--bad:#ff6b6b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:20px 16px 8px;max-width:1200px;margin:auto}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:13px}
+.controls{max-width:1200px;margin:auto;padding:8px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:end}
+.controls label{display:flex;flex-direction:column;font-size:12px;color:var(--muted);gap:2px}
+input,select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--text);min-width:0}
+input[type=number]{width:110px}
+.chk{flex-direction:row!important;align-items:center;gap:6px!important;font-size:14px!important;color:var(--text)!important;padding-bottom:6px}
+main{max-width:1200px;margin:auto;padding:8px 16px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--line);display:block}
+.noimg{width:100%;aspect-ratio:4/3;background:var(--line)}
+.body{padding:10px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.price{font-size:19px;font-weight:650}
+.meta{color:var(--muted);font-size:13px}
+.title{font-size:14px}
+.links{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:6px}
+.links a{font-size:12px;color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.badge{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:var(--new);border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:middle}
+.health{max-width:1200px;margin:auto;padding:0 16px;font-size:12px;color:var(--muted)}
+.health span{margin-right:12px}.ok{color:var(--ok)}.bad{color:var(--bad)}
+.empty{grid-column:1/-1;color:var(--muted);padding:40px 0;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<h1>Flats near Costa da Caparica</h1>
+<div class="sub" id="sub">Loading…</div>
+</header>
+<div class="health" id="health"></div>
+<div class="controls">
+<label>Search<input id="q" type="search" placeholder="street, agency…"></label>
+<label>Rooms<select id="typ"><option value="">Any</option><option value="2">T2</option><option value="3">T3</option><option value="4">T4</option></select></label>
+<label>Max price €<input id="pmax" type="number" step="5000"></label>
+<label>Min area m²<input id="amin" type="number" step="5"></label>
+<label>Max €/m²<input id="ppmmax" type="number" step="100"></label>
+<label>Max distance km<input id="dmax" type="number" step="0.5"></label>
+<label>Source<select id="src"><option value="">Any</option></select></label>
+<label>Sort by<select id="sort">
+<option value="first_seen:desc">Newest first</option>
+<option value="price:asc">Price, low to high</option>
+<option value="price:desc">Price, high to low</option>
+<option value="price_per_m2:asc">€/m², low to high</option>
+<option value="price_per_m2:desc">€/m², high to low</option>
+<option value="area:desc">Area, largest first</option>
+<option value="area:asc">Area, smallest first</option>
+<option value="distance_km:asc">Closest first</option>
+</select></label>
+<label class="chk"><input id="newonly" type="checkbox"> New in last 24 h</label>
+</div>
+<main id="list"></main>
+<script>
+const $ = id => document.getElementById(id);
+const fmt = n => n == null ? '–' : n.toLocaleString('pt-PT');
+let data = {listings: []};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https:\/\//.test(u || '') ? u : '#';
+
+function render(){
+  const q = $('q').value.trim().toLowerCase(), typ = $('typ').value, src = $('src').value;
+  const pmax = +$('pmax').value || Infinity, amin = +$('amin').value || 0, ppm = +$('ppmmax').value || Infinity, dmax = +$('dmax').value || Infinity;
+  const newonly = $('newonly').checked, since = Date.now() - 864e5;
+  const [key, dir] = $('sort').value.split(':');
+  let rows = data.listings.filter(g =>
+    (!typ || g.typology == typ) && g.price <= pmax && (amin === 0 || (g.area || 0) >= amin) &&
+    (ppm === Infinity || (g.price_per_m2 != null && g.price_per_m2 <= ppm)) &&
+    (dmax === Infinity || g.distance_km == null || g.distance_km <= dmax) &&
+    (!src || g.sources.includes(src)) && (!newonly || Date.parse(g.first_seen) >= since) &&
+    (!q || JSON.stringify([g.title, g.location, g.members.map(m => [m.title, m.agency, m.location])]).toLowerCase().includes(q)));
+  rows.sort((a, b) => {
+    const x = key === 'first_seen' ? Date.parse(a[key]) : a[key], y = key === 'first_seen' ? Date.parse(b[key]) : b[key];
+    if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
+    return dir === 'asc' ? x - y : y - x;
+  });
+  $('list').innerHTML = rows.length ? rows.map(g => {
+    const isNew = Date.parse(g.first_seen) >= since;
+    const dist = g.distance_km != null ? `${g.distance_km} km` : 'location approximate';
+    return `<article class="card">
+      ${g.image ? `<img loading="lazy" src="${esc(safeUrl(g.image))}" alt="">` : '<div class="noimg"></div>'}
+      <div class="body">
+        <div class="price">${fmt(g.price)} €${isNew ? '<span class="badge">NEW</span>' : ''}</div>
+        <div class="meta">T${g.typology} · ${g.area ? fmt(g.area) + ' m²' : 'area n/a'} · ${g.price_per_m2 ? fmt(g.price_per_m2) + ' €/m²' : '–'} · ${dist}</div>
+        <div class="title">${esc(g.title)}</div>
+        <div class="meta">${esc(g.location || '')} · seen since ${new Date(g.first_seen).toLocaleDateString('pt-PT')}</div>
+        <div class="links">${g.members.map(m => `<a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.source)}${m.agency ? ' · ' + esc(m.agency) : ''}${m.price !== g.price ? ' · ' + fmt(m.price) + ' €' : ''}</a>`).join('')}</div>
+      </div></article>`;
+  }).join('') : '<div class="empty">No flats match these filters.</div>';
+  $('sub').textContent = `${rows.length} of ${data.listings.length} flats · within ${data.config?.radius_km ?? '?'} km of ${data.config?.center_name ?? 'Costa da Caparica'} · updated ${data.updated ? new Date(data.updated).toLocaleString('pt-PT') : 'never'}`;
+}
+
+fetch('listings.json?' + Date.now()).then(r => r.json()).then(d => {
+  data = d;
+  const sources = [...new Set(d.listings.flatMap(g => g.sources))].sort();
+  $('src').innerHTML += sources.map(s => `<option>${esc(s)}</option>`).join('');
+  $('health').innerHTML = Object.entries(d.health || {}).map(([s, h]) =>
+    `<span class="${h.ok ? 'ok' : 'bad'}">${h.ok ? '●' : '○'} ${esc(h.name || s)}: ${h.ok ? (h.matching ?? 0) + ' matching' : 'failed, showing last known'}</span>`).join('');
+  render();
+}).catch(() => { $('sub').textContent = 'No data yet. The first hourly run will fill this page.'; });
+document.querySelectorAll('input,select').forEach(el => el.addEventListener('input', render));
+</script>
+</body>
+</html>

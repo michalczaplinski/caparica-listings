@@ -21,7 +21,7 @@ for name in SOURCES:
     kept = [l for l in raw if keep(l, cfg)]
     if not raw:
         problems.append('no listings returned')
-    for l in raw:
+    for l in kept:
         for f in ('url', 'price', 'typology', 'source_id'):
             if l.get(f) in (None, ''):
                 problems.append(f'{l.get("source_id")}: missing {f}')
