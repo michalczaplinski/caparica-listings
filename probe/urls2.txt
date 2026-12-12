@@ -1,0 +1,8 @@
+remax https://www.remax.pt/pt/comprar/imoveis/habitacao/setubal/almada/r/t
+era https://www.era.pt/comprar?ob=1&tp=1,2
+c21 https://www.century21.pt/comprar/imoveis/distrito-setubal/concelho-almada
+kw https://www.kwportugal.pt/pt/imoveis?types=1
+sapo1 https://casa.sapo.pt/comprar-apartamentos/costa-da-caparica/
+sapo2 https://casa.sapo.pt/comprar-apartamentos/almada/?gp=420000
+imodetail https://www.imovirtual.com/pt/anuncio/apartamento-t3-totalmente-remodelado-a-estrear-costa-da-caparica-ID1hXfe
+scdetail https://supercasa.pt/venda-apartamento-t2-almada/i2209643
