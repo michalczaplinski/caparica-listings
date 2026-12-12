@@ -1,0 +1,18 @@
+idealista curl=403 size=5480
+imovirtual curl=200 size=986411
+supercasa curl=200 size=919366
+casasapo curl=200 size=586090
+remax curl=200 size=704126
+era curl=200 size=76060
+century21 curl=200 size=88528
+kw curl=200 size=202025
+nestoria curl=401 size=13
+idealista pw=403 size=45134 title=Um momento…
+imovirtual pw=200 size=1108823 title=Casas e apartamentos para comprar: Costa Da Caparica, Almada | Imovirtual.com
+supercasa pw=200 size=839351 title=Casas e apartamentos para venda em Costa da Caparica, Almada, Setúbal - SUPERCASA
+casasapo pw=200 size=598929 title=1 021 Casas para Venda, Apartamentos em Almada - CASA SAPO - Portal Nacional de Imobiliário
+remax pw=200 size=755394 title=RE/MAX Portugal
+era pw=200 size=2450213 title=ERA Imobiliária - Agência Imobiliária em Portugal
+century21 pw=200 size=138371 title=CENTURY 21® Portugal | Encontre a sua casa.
+kw pw=200 size=654157 title=KW Portugal
+nestoria pw=401 size=164 title=
