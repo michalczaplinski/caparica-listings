@@ -1,18 +1,34 @@
 name: probe
-on: workflow_dispatch
+# Developer test run: checks every source and runs the scraper twice with a test config,
+# then pushes the outputs to a debug-<run id> branch. Does not touch main.
+on:
+  workflow_dispatch:
+    inputs:
+      test_config:
+        description: 'Search config JSON for this test run'
+        required: true
 permissions:
   contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: pip install requests
-      - run: mkdir -p out; python probe/dev.py || true
+      - run: pip install requests pytest
+      - run: python -m pytest -q scraper/test_logic.py
+      - env: {SEARCH_CONFIG: '${{ inputs.test_config }}'}
+        run: mkdir -p out; python scraper/check_sources.py || true
+      - env: {SEARCH_CONFIG: '${{ inputs.test_config }}'}
+        run: |
+          python scraper/run.py 2>&1 | tee out/run1.log || true
+          cp out/new.json out/new1.json || true
+          python scraper/run.py 2>&1 | tee out/run2.log || true
+          python scraper/notify.py > out/issue2.md || echo "no new on run 2" > out/issue2.md
       - name: push dumps
         run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
           git checkout -b debug-$GITHUB_RUN_ID
-          git add -f out; git commit -m dumps; git push origin HEAD
+          git add -f out data docs; git commit -m dumps; git push origin HEAD
