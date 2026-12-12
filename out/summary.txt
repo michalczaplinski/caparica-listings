@@ -1,0 +1,8 @@
+remax 200 260254 642 imóveis para comprar em Almada | RE/MAX Portugal final=https://remax.pt/pt/comprar/imoveis/habitacao/setubal/almada/r/t xhr=23
+era 200 1701526 Comprar Casas, Apartamentos, Imóveis | ERA Imobiliária final=https://www.era.pt/comprar?ob=1&tp=1,2&ord=3&ir=1&nr=0&page=1 xhr=11
+c21 200 439783 Casas à venda em Almada | CENTURY 21 final=https://century21.pt/comprar/imoveis/distrito-setubal/concelho-almada xhr=5
+kw 200 745695 Imóveis | KW final=https://www.kwportugal.pt/pt/imoveis?types=1&business=1%2C3%2C5&orderBy=date%2Cdesc&viewType=grid&priceMin=150&priceMax=36000000&rooms=all&bathrooms=all&parkings=all xhr=14
+sapo1 500 110  final=https://casa.sapo.pt/comprar-apartamentos/costa-da-caparica/ xhr=0
+sapo2 500 110  final=https://casa.sapo.pt/comprar-apartamentos/almada/?gp=420000 xhr=0
+imodetail 200 471511 T3, apartamento para comprar - Costa da Caparica, Almada, Setúbal - 19055652 • www.imovirtual.com final=https://www.imovirtual.com/pt/anuncio/apartamento-t3-totalmente-remodelado-a-estrear-costa-da-caparica-ID1hXfe xhr=14
+scdetail 200 332378 Apartamento T2 à venda em Costa da Caparica, Almada - SUPERCASA final=https://supercasa.pt/venda-apartamento-t2-almada/i2209643 xhr=0
