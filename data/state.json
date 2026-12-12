@@ -1,0 +1,522 @@
+{
+ "groups": {
+  "imovirtual:17161439": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:17229156": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:17673298": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18145034": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18175157": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18447882": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18503803": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18536465": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18588093": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18598379": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18633585": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18649375": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18668415": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18679409": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18731290": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18735243": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18738982": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18738989": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18841345": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18862329": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18890542": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18958216": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:18985169": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19019012": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19021202": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19049802": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19054675": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19055652": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19068706": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19074523": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19095781": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19096943": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19140995": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19143153": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19148267": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19150601": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19156230": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19170055": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19209630": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19213927": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19216486": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19216573": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19228270": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19249764": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19274339": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19274341": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19274553": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19274554": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19275888": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19283401": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19284808": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19287219": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19294607": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19297772": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19299077": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19304331": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19307472": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19308851": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19309354": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19315099": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19317024": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19318428": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19324259": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19325416": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19325687": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19334090": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19334166": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19336358": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19337337": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19338537": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19339944": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19340984": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19355802": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19356460": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19358946": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19369243": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19370947": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19382643": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:19388053": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "imovirtual:9000062399": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:121021490-48": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:121021490-50": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:121021490-52": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:122081555-1": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:122081555-4": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:123021036-40": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:123021038-62": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:123021038-63": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:124151353-3": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:124621068-60": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:125191008-216": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  },
+  "remax:125221067-16": {
+   "first_seen": "2026-12-12T23:39:57+00:00",
+   "last_seen": "2026-12-12T23:40:53+00:00"
+  }
+ },
+ "health": {
+  "century21": {
+   "checked": "2026-12-12T23:40:53+00:00",
+   "matching": 10,
+   "name": "Century 21",
+   "ok": true,
+   "raw": 26,
+   "seconds": 0.4
+  },
+  "imovirtual": {
+   "checked": "2026-12-12T23:40:53+00:00",
+   "error": "RuntimeError: GET https://www.imovirtual.com/pt/resultados/comprar/apartamento/setubal/almada/costa-da-caparica?priceMax=500000&roomsNumber=%5BTHREE%2CFOUR%2CFIVE%5D&limit=72&page=1 failed: HTTP 403",
+   "name": "imovirtual",
+   "ok": false
+  },
+  "remax": {
+   "checked": "2026-12-12T23:40:53+00:00",
+   "matching": 26,
+   "name": "RE/MAX",
+   "ok": true,
+   "raw": 66,
+   "seconds": 1.9
+  },
+  "supercasa": {
+   "checked": "2026-12-12T23:40:53+00:00",
+   "error": "RuntimeError: GET https://supercasa.pt/comprar-casas/almada/costa-da-caparica failed: HTTP 500",
+   "name": "supercasa",
+   "ok": false
+  }
+ },
+ "key_to_group": {
+  "century21:0651-06312": "imovirtual:19325687",
+  "century21:C0221-03923": "imovirtual:19209630",
+  "century21:C0221-03925": "imovirtual:19334166",
+  "century21:C0222-06824": "imovirtual:19049802",
+  "century21:C0379-00997": "imovirtual:9000062399",
+  "century21:C0379-01098": "imovirtual:17229156",
+  "century21:C0379-01112": "remax:123021038-62",
+  "century21:C0442-00672": "imovirtual:19068706",
+  "century21:C0442-00805": "imovirtual:19356460",
+  "century21:C0490-00622": "imovirtual:19324259",
+  "imovirtual:17161439": "imovirtual:17161439",
+  "imovirtual:17229156": "imovirtual:17229156",
+  "imovirtual:17673298": "imovirtual:17673298",
+  "imovirtual:18145034": "imovirtual:18145034",
+  "imovirtual:18175157": "imovirtual:18175157",
+  "imovirtual:18447882": "imovirtual:18447882",
+  "imovirtual:18503803": "imovirtual:18503803",
+  "imovirtual:18536465": "imovirtual:18536465",
+  "imovirtual:18588093": "imovirtual:18588093",
+  "imovirtual:18598379": "imovirtual:18598379",
+  "imovirtual:18633585": "imovirtual:18633585",
+  "imovirtual:18649375": "imovirtual:18649375",
+  "imovirtual:18668415": "imovirtual:18668415",
+  "imovirtual:18679409": "imovirtual:18679409",
+  "imovirtual:18731290": "imovirtual:18731290",
+  "imovirtual:18735243": "imovirtual:18735243",
+  "imovirtual:18738982": "imovirtual:18738982",
+  "imovirtual:18738989": "imovirtual:18738989",
+  "imovirtual:18841345": "imovirtual:18841345",
+  "imovirtual:18862329": "imovirtual:18862329",
+  "imovirtual:18890542": "imovirtual:18890542",
+  "imovirtual:18958216": "imovirtual:18958216",
+  "imovirtual:18985169": "imovirtual:18985169",
+  "imovirtual:19019012": "imovirtual:19019012",
+  "imovirtual:19021202": "imovirtual:19021202",
+  "imovirtual:19049802": "imovirtual:19049802",
+  "imovirtual:19054675": "imovirtual:19054675",
+  "imovirtual:19055652": "imovirtual:19055652",
+  "imovirtual:19068706": "imovirtual:19068706",
+  "imovirtual:19074523": "imovirtual:19074523",
+  "imovirtual:19095781": "imovirtual:19095781",
+  "imovirtual:19096943": "imovirtual:19096943",
+  "imovirtual:19140995": "imovirtual:19140995",
+  "imovirtual:19143153": "imovirtual:19143153",
+  "imovirtual:19148267": "imovirtual:19148267",
+  "imovirtual:19150601": "imovirtual:19150601",
+  "imovirtual:19156230": "imovirtual:19156230",
+  "imovirtual:19170055": "imovirtual:19170055",
+  "imovirtual:19209630": "imovirtual:19209630",
+  "imovirtual:19213927": "imovirtual:19213927",
+  "imovirtual:19216486": "imovirtual:19216486",
+  "imovirtual:19216573": "imovirtual:19216573",
+  "imovirtual:19228270": "imovirtual:19228270",
+  "imovirtual:19249764": "imovirtual:19249764",
+  "imovirtual:19274339": "imovirtual:19274339",
+  "imovirtual:19274341": "imovirtual:19274341",
+  "imovirtual:19274553": "imovirtual:19274553",
+  "imovirtual:19274554": "imovirtual:19274554",
+  "imovirtual:19275888": "imovirtual:19275888",
+  "imovirtual:19283401": "imovirtual:19283401",
+  "imovirtual:19284808": "imovirtual:19284808",
+  "imovirtual:19287219": "imovirtual:19287219",
+  "imovirtual:19294607": "imovirtual:19294607",
+  "imovirtual:19297772": "imovirtual:19297772",
+  "imovirtual:19299077": "imovirtual:19299077",
+  "imovirtual:19304331": "imovirtual:19304331",
+  "imovirtual:19307472": "imovirtual:19307472",
+  "imovirtual:19308851": "imovirtual:19308851",
+  "imovirtual:19309354": "imovirtual:19309354",
+  "imovirtual:19315099": "imovirtual:19315099",
+  "imovirtual:19317024": "imovirtual:19317024",
+  "imovirtual:19318428": "imovirtual:19318428",
+  "imovirtual:19324259": "imovirtual:19324259",
+  "imovirtual:19325416": "imovirtual:19325416",
+  "imovirtual:19325687": "imovirtual:19325687",
+  "imovirtual:19334090": "imovirtual:19334090",
+  "imovirtual:19334166": "imovirtual:19334166",
+  "imovirtual:19336358": "imovirtual:19336358",
+  "imovirtual:19337337": "imovirtual:19337337",
+  "imovirtual:19338537": "imovirtual:19338537",
+  "imovirtual:19339944": "imovirtual:19339944",
+  "imovirtual:19340984": "imovirtual:19340984",
+  "imovirtual:19355802": "imovirtual:19355802",
+  "imovirtual:19356460": "imovirtual:19356460",
+  "imovirtual:19358946": "imovirtual:19358946",
+  "imovirtual:19369243": "imovirtual:19369243",
+  "imovirtual:19370947": "imovirtual:19370947",
+  "imovirtual:19382643": "imovirtual:19382643",
+  "imovirtual:19388053": "imovirtual:19388053",
+  "imovirtual:9000062399": "imovirtual:9000062399",
+  "remax:120401440-6": "imovirtual:19356460",
+  "remax:120531405-373": "imovirtual:19274341",
+  "remax:120531405-374": "imovirtual:19274339",
+  "remax:120531405-379": "imovirtual:19274554",
+  "remax:120531405-380": "imovirtual:19274554",
+  "remax:120881249-127": "imovirtual:19325416",
+  "remax:120991397-731": "imovirtual:19055652",
+  "remax:121021480-54": "imovirtual:19284808",
+  "remax:121021490-48": "remax:121021490-48",
+  "remax:121021490-50": "remax:121021490-50",
+  "remax:121021490-52": "remax:121021490-52",
+  "remax:121701540-42": "imovirtual:19336358",
+  "remax:122081221-353": "imovirtual:19275888",
+  "remax:122081555-1": "remax:122081555-1",
+  "remax:122081555-4": "remax:122081555-4",
+  "remax:123021036-40": "remax:123021036-40",
+  "remax:123021038-62": "remax:123021038-62",
+  "remax:123021038-63": "remax:123021038-63",
+  "remax:123251068-389": "imovirtual:19304331",
+  "remax:124001037-92": "imovirtual:19074523",
+  "remax:124151353-3": "remax:124151353-3",
+  "remax:124621068-60": "remax:124621068-60",
+  "remax:125191008-216": "remax:125191008-216",
+  "remax:125201091-68": "imovirtual:19382643",
+  "remax:125221067-16": "remax:125221067-16",
+  "remax:126911028-23": "imovirtual:19096943"
+ },
+ "last_run": "2026-12-12T23:40:53+00:00",
+ "runs": 2
+}

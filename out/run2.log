@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/home/runner/work/caparica-listings/caparica-listings/scraper/run.py", line 82, in main
+    raw = mod.fetch(cfg, cache)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/caparica-listings/caparica-listings/scraper/sources/imovirtual.py", line 13, in fetch
+    d = next_data(get(s, u).text)
+                  ^^^^^^^^^
+  File "/home/runner/work/caparica-listings/caparica-listings/scraper/common.py", line 20, in get
+    raise RuntimeError(f'GET {url} failed: {last}')
+RuntimeError: GET https://www.imovirtual.com/pt/resultados/comprar/apartamento/setubal/almada/costa-da-caparica?priceMax=500000&roomsNumber=%5BTHREE%2CFOUR%2CFIVE%5D&limit=72&page=1 failed: HTTP 403
+Traceback (most recent call last):
+  File "/home/runner/work/caparica-listings/caparica-listings/scraper/run.py", line 82, in main
+    raw = mod.fetch(cfg, cache)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/caparica-listings/caparica-listings/scraper/sources/supercasa.py", line 13, in fetch
+    h = get(s, u).text
+        ^^^^^^^^^
+  File "/home/runner/work/caparica-listings/caparica-listings/scraper/common.py", line 20, in get
+    raise RuntimeError(f'GET {url} failed: {last}')
+RuntimeError: GET https://supercasa.pt/comprar-casas/almada/costa-da-caparica failed: HTTP 500
+imovirtual {'ok': False, 'name': 'imovirtual', 'error': 'RuntimeError: GET https://www.imovirtual.com/pt/resultados/comprar/apartamento/setubal/almada/costa-da-caparica?priceMax=500000&roomsNumber=%5BTHREE%2CFOUR%2CFIVE%5D&limit=72&page=1 failed: HTTP 403', 'checked': '2026-12-12T23:40:53+00:00'}
+remax {'ok': True, 'name': 'RE/MAX', 'raw': 66, 'matching': 26, 'seconds': 1.9, 'checked': '2026-12-12T23:40:53+00:00'}
+century21 {'ok': True, 'name': 'Century 21', 'raw': 26, 'matching': 10, 'seconds': 0.4, 'checked': '2026-12-12T23:40:53+00:00'}
+supercasa {'ok': False, 'name': 'supercasa', 'error': 'RuntimeError: GET https://supercasa.pt/comprar-casas/almada/costa-da-caparica failed: HTTP 500', 'checked': '2026-12-12T23:40:53+00:00'}
+116 listings -> 92 unique flats, 0 new

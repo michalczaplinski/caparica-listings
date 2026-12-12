@@ -1,0 +1,8 @@
+OK imovirtual: 217 fetched, 83 match, 83/83 with area, 83/83 with coordinates
+OK remax: 66 fetched, 26 match, 26/26 with area, 26/26 with coordinates
+WARN century21: 26 fetched, 10 match, 10/10 with area, 10/10 with coordinates
+    - C0410-01410: missing typology
+    - C0223-10201: missing typology
+    - 1769-02389: missing typology
+    - C0490-00559: missing typology
+FAIL supercasa: RuntimeError: GET https://supercasa.pt/comprar-casas/almada/costa-da-caparica failed: HTTP 500
