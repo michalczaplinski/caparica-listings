@@ -1,0 +1,7 @@
+query PropertiesQuery($cursor: String, $limit: Int, $business_id: [Int], $type_id: [Int], $municipality_id: [Int], $parish_id: [Int], $max_price: Float) {
+  propertiesPaginated(cursor: $cursor, limit: $limit, business_id: $business_id, type_id: $type_id, municipality_id: $municipality_id, parish_id: $parish_id, max_price: $max_price) {
+    data { id reference title address price total_area number_of_rooms typology_name created_at default_image_url
+      property_type { id name } parish { id name } municipality { id name } agency { name } }
+    next_cursor per_page
+  }
+}
