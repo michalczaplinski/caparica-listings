@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '33 * * * *'   # every hour
   workflow_dispatch:
+    inputs:
+      firecrawl_now:
+        description: 'Read the Firecrawl sites now even if not due'
+        type: boolean
+        default: false
 permissions:
   contents: write
   issues: write
@@ -23,6 +28,8 @@ jobs:
       - name: Scrape
         env:
           SEARCH_CONFIG: ${{ secrets.SEARCH_CONFIG }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          FIRECRAWL_FORCE: ${{ inputs.firecrawl_now && '1' || '' }}
         run: mkdir -p out data && python scraper/run.py
       - name: Save results
         run: |

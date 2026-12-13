@@ -12,11 +12,13 @@ cache = load('data/cache.json', {})
 s = session()
 failed = []
 report = []
-for name in SOURCES:
+for name in [n for n in SOURCES if n != 'firecrawl' or os.environ.get('FIRECRAWL_FORCE')]:
     problems = []
     try:
         raw = importlib.import_module('sources.' + name).fetch(cfg, cache)
     except Exception as e:
+        if type(e).__name__ == 'Skip':
+            report.append(f'SKIP {name}: {e}'); continue
         failed.append(name); report.append(f'FAIL {name}: {type(e).__name__}: {e}'); continue
     kept = [l for l in raw if keep(l, cfg)]
     if not raw:

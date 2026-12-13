@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import haversine_km
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SOURCES = ['imovirtual', 'remax', 'century21', 'supercasa']
+SOURCES = ['imovirtual', 'remax', 'century21', 'supercasa', 'firecrawl']
 
 
 def load(path, default):
@@ -68,6 +68,32 @@ def similar(a, b):
     return abs(pa - pb) / max(pa, pb) <= 0.02 and (not (a['area'] and b['area']) or abs(a['area'] - b['area']) <= 2)
 
 
+def add_missing_images(listings, cache):
+    """Every flat should have a photo: read og:image from the listing page when a source gave none."""
+    import re
+    from common import session
+    s = None
+    for l in listings:
+        if l.get('image'):
+            continue
+        ck = 'img:' + l['key']
+        if ck not in cache:
+            if 'idealista.' in l['url']:
+                continue  # blocks direct requests; Firecrawl gives its photos
+            s = s or session()
+            try:
+                h = s.get(l['url'], timeout=30).text
+                m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', h) or \
+                    re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', h)
+                if not m:
+                    continue
+                cache[ck] = m.group(1).replace('&amp;', '&')
+                time.sleep(1)
+            except Exception:
+                continue
+        l['image'] = cache[ck]
+
+
 def group(current, k2g):
     """Groups listings that are the same flat. k2g (listing key -> group id) keeps ids stable between runs."""
     by_group = {}
@@ -105,13 +131,20 @@ def main():
             raw = mod.fetch(cfg, cache)
             kept = [l for l in raw if keep(l, cfg)]
             for l in kept:
-                l['key'] = f'{name}:{l["source_id"]}'
+                l['key'] = f'{name}:{l["source"]}:{l["source_id"]}' if name == 'firecrawl' else f'{name}:{l["source_id"]}'
             current += kept
             health[name] = {'ok': True, 'name': mod.NAME, 'raw': len(raw), 'matching': len(kept),
                             'seconds': round(time.time() - t, 1), 'checked': now}
             if len(raw) == 0:
                 health[name].update(ok=False, error='returned no listings at all (site layout may have changed)')
         except Exception as e:
+            if type(e).__name__ == 'Skip':
+                # not configured, or not due this hour: carry the last results and status forward
+                current += [l for l in prev.values() if l['key'].startswith(name + ':')]
+                if name in state.get('health', {}):
+                    health[name] = state['health'][name]
+                print(name, 'skipped:', e)
+                continue
             traceback.print_exc()
             health[name] = {'ok': False, 'name': name, 'error': f'{type(e).__name__}: {e}'[:300], 'checked': now}
         if not health[name]['ok']:
@@ -122,6 +155,7 @@ def main():
     # deduplicate: keep existing group ids stable, attach new listings to matching groups
     # one copy per listing (a portal can return the same ad under two neighbouring parishes)
     current = list({l['key']: l for l in current}.values())
+    add_missing_images(current, cache)
     by_group = group(current, state['key_to_group'])
 
     first_run = state['runs'] == 0

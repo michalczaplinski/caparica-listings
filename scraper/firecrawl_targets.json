@@ -1,0 +1,11 @@
+{
+  "_note": "Search-result pages read through Firecrawl. Each page is one area; listings get an approximate location. Add or remove pages here.",
+  "every_hours": 3,
+  "max_pages_per_target": 4,
+  "targets": [
+    {"source": "idealista", "url": "https://www.idealista.pt/comprar-casas/almada/costa-da-caparica/", "page": "https://www.idealista.pt/comprar-casas/almada/costa-da-caparica/pagina-{n}"},
+    {"source": "idealista", "url": "https://www.idealista.pt/comprar-casas/almada/caparica-e-trafaria/", "page": "https://www.idealista.pt/comprar-casas/almada/caparica-e-trafaria/pagina-{n}"},
+    {"source": "Trovit", "url": "https://casa.trovit.pt/apartamentos-costa-caparica", "page": "https://casa.trovit.pt/apartamentos-costa-caparica/{n}"},
+    {"source": "Casa Sapo", "url": "https://casa.sapo.pt/comprar-apartamentos/almada/", "page": "https://casa.sapo.pt/comprar-apartamentos/almada/?pn={n}"}
+  ]
+}
