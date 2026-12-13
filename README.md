@@ -5,7 +5,7 @@ An hourly scraper and a static dashboard for flats for sale around Costa da Capa
 - **Sources:** Imovirtual (covers most local agencies, e.g. ERA Caparica, Viver nas Ondas), RE/MAX, Century 21, Supercasa.
 - **Not covered:** idealista (blocks automated access), ERA and KW Portugal own sites (their data APIs refuse outside requests), Casa Sapo (filtered search pages error out).
 - **Dashboard:** `docs/index.html`, served by GitHub Pages from the `/docs` folder of `main`.
-- **Refresh:** `.github/workflows/scrape.yml` runs every hour at :17.
+- **Refresh:** `.github/workflows/scrape.yml` runs every hour at :33.
 - **Alerts:** every new flat opens a GitHub issue that mentions the repo owner, so GitHub notifies you by email and in the app.
 - **Health:** `.github/workflows/check-sources.yml` checks every source each morning and fails loudly if a site changes.
 - **Duplicates:** listings from different sites are merged when the rooms match, prices are within 5%, areas within 4% and the pins within 500 m (stricter when a site gives no coordinates).
