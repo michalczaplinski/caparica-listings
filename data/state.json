@@ -1,212 +1,276 @@
 {
  "groups": {
+  "firecrawl:Supercasa:i2310515": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:Trovit:trovit-PT-3010000791573205854?trovit_type=1&search_terms=apartamentos+costa+caparica": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:Trovit:trovit-PT-3450000777662738495?trovit_type=1&search_terms=apartamentos+costa+caparica": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:Trovit:trovit-PT-4620003792782459220?trovit_type=1&search_terms=apartamentos+costa+caparica": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:Trovit:trovit-PT-6530000790449912408?trovit_type=1&search_terms=apartamentos+costa+caparica": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:Trovit:trovit-PT-6730002761846651980?trovit_type=1&search_terms=apartamentos+costa+caparica": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:idealista:34365777": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:idealista:34472641": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:idealista:35388919": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:idealista:35389892": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:idealista:35420680": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:idealista:35420822": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:idealista:35424402": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:idealista:35513611": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:idealista:35520846": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
+  "firecrawl:idealista:35520895": {
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "last_seen": "2026-12-13T10:51:37+00:00"
+  },
   "imovirtual:17161439": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:18890542": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:18985169": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19049802": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19055652": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19096943": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19143153": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19150601": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19156230": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19170055": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19216486": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19216573": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19228270": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19274339": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19274341": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19274553": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19274554": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19275888": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19283401": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19284808": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19287219": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19294607": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19297772": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19299077": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19307472": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19308851": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19309354": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19315099": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19317024": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19324259": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19325416": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19325687": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19334090": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19336358": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19337337": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19339944": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19340984": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19355802": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19356460": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19358946": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19369243": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19370947": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19382643": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:19388053": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "imovirtual:9000062401": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "remax:121021490-48": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "remax:122081555-4": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "remax:123021036-40": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "remax:123021038-63": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "remax:124621068-60": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "remax:125191008-216": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "remax:125221067-16": {
    "first_seen": "2026-12-13T10:13:26+00:00",
-   "last_seen": "2026-12-13T10:51:03+00:00"
+   "last_seen": "2026-12-13T10:51:37+00:00"
   },
   "supercasa:2206717": {
    "first_seen": "2026-12-13T10:13:26+00:00",
@@ -255,34 +319,36 @@
  },
  "health": {
   "century21": {
-   "checked": "2026-12-13T10:51:03+00:00",
+   "checked": "2026-12-13T10:51:37+00:00",
    "matching": 5,
    "name": "Century 21",
    "ok": true,
    "raw": 19,
-   "seconds": 0.5
+   "seconds": 1.0
   },
   "firecrawl": {
-   "checked": "2026-12-13T10:51:03+00:00",
-   "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/caparica-listings/caparica-listings/scraper/scraper/firecrawl_targets.json'",
-   "name": "firecrawl",
-   "ok": false
+   "checked": "2026-12-13T10:51:37+00:00",
+   "matching": 26,
+   "name": "Firecrawl",
+   "ok": true,
+   "raw": 84,
+   "seconds": 435.4
   },
   "imovirtual": {
-   "checked": "2026-12-13T10:51:03+00:00",
+   "checked": "2026-12-13T10:51:37+00:00",
    "matching": 47,
    "name": "Imovirtual",
    "ok": true,
    "raw": 135,
-   "seconds": 6.1
+   "seconds": 5.8
   },
   "remax": {
-   "checked": "2026-12-13T10:51:03+00:00",
+   "checked": "2026-12-13T10:51:37+00:00",
    "matching": 19,
    "name": "RE/MAX",
    "ok": true,
    "raw": 66,
-   "seconds": 1.1
+   "seconds": 1.4
   }
  },
  "key_to_group": {
@@ -291,6 +357,32 @@
   "century21:C0379-00997": "imovirtual:9000062401",
   "century21:C0442-00805": "imovirtual:19356460",
   "century21:C0490-00622": "imovirtual:19324259",
+  "firecrawl:Supercasa:i2202237": "imovirtual:19317024",
+  "firecrawl:Supercasa:i2206717": "firecrawl:idealista:35388919",
+  "firecrawl:Supercasa:i2209643": "firecrawl:Trovit:trovit-PT-6730002761846651980?trovit_type=1&search_terms=apartamentos+costa+caparica",
+  "firecrawl:Supercasa:i2219142": "imovirtual:19170055",
+  "firecrawl:Supercasa:i2288833": "imovirtual:19355802",
+  "firecrawl:Supercasa:i2310515": "firecrawl:Supercasa:i2310515",
+  "firecrawl:Supercasa:i2333325": "imovirtual:19287219",
+  "firecrawl:Trovit:trovit-PT-3010000791573205854?trovit_type=1&search_terms=apartamentos+costa+caparica": "firecrawl:Trovit:trovit-PT-3010000791573205854?trovit_type=1&search_terms=apartamentos+costa+caparica",
+  "firecrawl:Trovit:trovit-PT-3450000777662738495?trovit_type=1&search_terms=apartamentos+costa+caparica": "firecrawl:Trovit:trovit-PT-3450000777662738495?trovit_type=1&search_terms=apartamentos+costa+caparica",
+  "firecrawl:Trovit:trovit-PT-4620003792782459220?trovit_type=1&search_terms=apartamentos+costa+caparica": "firecrawl:Trovit:trovit-PT-4620003792782459220?trovit_type=1&search_terms=apartamentos+costa+caparica",
+  "firecrawl:Trovit:trovit-PT-5530002793819184793?trovit_type=1&search_terms=apartamentos+costa+caparica": "imovirtual:19334090",
+  "firecrawl:Trovit:trovit-PT-6310003795201518309?trovit_type=1&search_terms=apartamentos+costa+caparica": "remax:125191008-216",
+  "firecrawl:Trovit:trovit-PT-6530000790449912408?trovit_type=1&search_terms=apartamentos+costa+caparica": "firecrawl:Trovit:trovit-PT-6530000790449912408?trovit_type=1&search_terms=apartamentos+costa+caparica",
+  "firecrawl:Trovit:trovit-PT-6730002761846651980?trovit_type=1&search_terms=apartamentos+costa+caparica": "firecrawl:Trovit:trovit-PT-6730002761846651980?trovit_type=1&search_terms=apartamentos+costa+caparica",
+  "firecrawl:idealista:34365777": "firecrawl:idealista:34365777",
+  "firecrawl:idealista:34472641": "firecrawl:idealista:34472641",
+  "firecrawl:idealista:35388919": "firecrawl:idealista:35388919",
+  "firecrawl:idealista:35389892": "firecrawl:idealista:35389892",
+  "firecrawl:idealista:35403687": "imovirtual:19307472",
+  "firecrawl:idealista:35420680": "firecrawl:idealista:35420680",
+  "firecrawl:idealista:35420822": "firecrawl:idealista:35420822",
+  "firecrawl:idealista:35424402": "firecrawl:idealista:35424402",
+  "firecrawl:idealista:35513611": "firecrawl:idealista:35513611",
+  "firecrawl:idealista:35520846": "firecrawl:idealista:35520846",
+  "firecrawl:idealista:35520895": "firecrawl:idealista:35520895",
+  "firecrawl:idealista:35536671": "remax:123021038-63",
   "imovirtual:17161439": "imovirtual:17161439",
   "imovirtual:18890542": "imovirtual:18890542",
   "imovirtual:18985169": "imovirtual:18985169",
@@ -373,6 +465,6 @@
   "supercasa:2346685": "supercasa:2346685",
   "supercasa:2347022": "supercasa:2347022"
  },
- "last_run": "2026-12-13T10:51:03+00:00",
- "runs": 4
+ "last_run": "2026-12-13T10:51:37+00:00",
+ "runs": 5
 }
