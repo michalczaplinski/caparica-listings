@@ -9,43 +9,43 @@
  },
  "health": {
   "century21": {
-   "checked": "2026-12-13T10:04:17+00:00",
+   "checked": "2026-12-13T10:13:26+00:00",
    "matching": 5,
    "name": "Century 21",
    "ok": true,
    "raw": 19,
-   "seconds": 102.8
+   "seconds": 0.9
   },
   "imovirtual": {
-   "checked": "2026-12-13T10:04:17+00:00",
+   "checked": "2026-12-13T10:13:26+00:00",
    "matching": 47,
    "name": "Imovirtual",
    "ok": true,
    "raw": 135,
-   "seconds": 323.5
+   "seconds": 6.9
   },
   "remax": {
-   "checked": "2026-12-13T10:04:17+00:00",
+   "checked": "2026-12-13T10:13:26+00:00",
    "matching": 19,
    "name": "RE/MAX",
    "ok": true,
    "raw": 66,
-   "seconds": 0.9
+   "seconds": 1.0
   },
   "supercasa": {
-   "checked": "2026-12-13T10:04:17+00:00",
+   "checked": "2026-12-13T10:13:26+00:00",
    "matching": 17,
    "name": "Supercasa",
    "ok": true,
    "raw": 115,
-   "seconds": 17.1
+   "seconds": 17.0
   }
  },
  "listings": [
   {
    "area": 92,
    "distance_km": 0.52,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19055652",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imx1dmRxazE3bDVxZy1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.YuQgjOFVSZGE045KZkEfb0frFu1lwqCfYt20XfpLPA8/image",
    "lat": 38.64845,
@@ -121,7 +121,7 @@
   {
    "area": 90,
    "distance_km": 0.4,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19150601",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5tN2Z1OHdlOTk3ejItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.2k6aCFY1QWxn1GzIz1iNXjxMbUxdQX16Jt9th4NfwUc/image",
    "lat": 38.64295,
@@ -159,7 +159,7 @@
   {
    "area": 77,
    "distance_km": 0.44,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19382643",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im9ibGVwNzJlaXZrcDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.mrRjMaAaVKTVewIkDwY8lswrFx4HT9e7PKeX_7D5qf4/image",
    "lat": 38.640812,
@@ -216,7 +216,7 @@
   {
    "area": 77,
    "distance_km": 0.68,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19308851",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Img0bjVybmZsZ3NoaC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.Vnh_QWpxq1uY2o3hlnOiFbgToEHPVXNRj9LJMlQC3DA/image",
    "lat": 38.64053,
@@ -273,7 +273,7 @@
   {
    "area": 60,
    "distance_km": 0.81,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19275888",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InlyaHg1bHlnNTBuNTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.9fGEPALHEfg7aLHD3keC-6wy_-l_EG078kAMXHQyrAE/image",
    "lat": 38.65185,
@@ -315,24 +315,6 @@
      "title": "Venda apartamento t2 almada costa de caparica",
      "typology": 2,
      "url": "https://remax.pt/pt/imoveis/venda-apartamento-t2-almada-costa-de-caparica/122081221-353"
-    },
-    {
-     "agency": null,
-     "approx_location": true,
-     "area": 60,
-     "distance_km": null,
-     "image": null,
-     "key": "supercasa:2293515",
-     "lat": null,
-     "location": "Costa da Caparica",
-     "lon": null,
-     "price": 338000.0,
-     "published": "2026-09-14T17:53:10.0000000Z",
-     "source": "Supercasa",
-     "source_id": "2293515",
-     "title": "Apartamento T2 em Costa da Caparica",
-     "typology": 2,
-     "url": "https://supercasa.pt/venda-apartamento-t2-almada/i2293515"
     }
    ],
    "price": 338000,
@@ -340,8 +322,7 @@
    "published": "2026-09-04T15:16:10.353",
    "sources": [
     "Imovirtual",
-    "RE/MAX",
-    "Supercasa"
+    "RE/MAX"
    ],
    "title": "Oferta da Escritura | Apartamento T2 Remodelado | Santo António da ...",
    "typology": 2
@@ -349,7 +330,7 @@
   {
    "area": 116,
    "distance_km": 0.38,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19369243",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjViOGtxNzFjYWF4MjEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.CVcF3ggw2w9rKQ4wym4XRwEl_ejWFYEyflgARPZcJTs/image",
    "lat": 38.643322,
@@ -387,7 +368,7 @@
   {
    "area": 74,
    "distance_km": 0.44,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19170055",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImUwcGFsOGVmdXUzajEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.zbSc5ednhWSMQuNqGwYY1GueKNcSg5G3xr8dNuXuCj8/image",
    "lat": 38.64839,
@@ -444,7 +425,7 @@
   {
    "area": 72,
    "distance_km": 1.43,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19356460",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im8xc3c4endsbTZsLUVDT1NZU1RFTSIsInciOlt7ImZuIjoiNjlubHBhN2VjcW03MS1BUFQiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.uPD6g-8S_LzdHTNvgRvY_tWceOg9w5_70J7CPDXGCW0/image",
    "lat": 38.65726,
@@ -504,34 +485,15 @@
      "title": "Magnífico T2 remodelado vista mar em Santo António na Costa da Caparica  | C0442-00805",
      "typology": 2,
      "url": "https://www.century21.pt/comprar/C0442-00805"
-    },
-    {
-     "agency": null,
-     "approx_location": true,
-     "area": 74,
-     "distance_km": null,
-     "image": null,
-     "key": "supercasa:2288833",
-     "lat": null,
-     "location": "Costa da Caparica",
-     "lon": null,
-     "price": 360000.0,
-     "published": "2026-09-07T23:11:12.0000000Z",
-     "source": "Supercasa",
-     "source_id": "2288833",
-     "title": "Apartamento T2 em Costa da Caparica",
-     "typology": 2,
-     "url": "https://supercasa.pt/venda-apartamento-t2-almada/i2288833"
     }
    ],
    "price": 349900,
    "price_per_m2": 4860,
-   "published": "2026-09-07T23:11:12.0000000Z",
+   "published": "2026-11-13T18:47:22+00:00",
    "sources": [
     "Century 21",
     "Imovirtual",
-    "RE/MAX",
-    "Supercasa"
+    "RE/MAX"
    ],
    "title": "Magnífico T2 remodelado vista mar em Santo António na Costa da Caparic",
    "typology": 2
@@ -539,7 +501,7 @@
   {
    "area": 73.5,
    "distance_km": 0.55,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19355802",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjcxcG1ncWZ3dnQycTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.sc_uJhYEe7NZ2FOSUnq0qhhmzT0pahjFICXYm0ViZmU/image",
    "lat": 38.6495,
@@ -563,13 +525,32 @@
      "title": "APARTAMENTO T2 na COSTA DA CAPARICA A 10 MINUTOS DA PRAIA",
      "typology": 2,
      "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t2-na-costa-da-caparica-a-10-minutos-da-praia-ID1jdkm"
+    },
+    {
+     "agency": null,
+     "approx_location": true,
+     "area": 74,
+     "distance_km": null,
+     "image": null,
+     "key": "supercasa:2288833",
+     "lat": null,
+     "location": "Costa da Caparica",
+     "lon": null,
+     "price": 360000.0,
+     "published": "2026-09-07T23:11:12.0000000Z",
+     "source": "Supercasa",
+     "source_id": "2288833",
+     "title": "Apartamento T2 em Costa da Caparica",
+     "typology": 2,
+     "url": "https://supercasa.pt/venda-apartamento-t2-almada/i2288833"
     }
    ],
    "price": 360000,
    "price_per_m2": 4898,
-   "published": "2026-11-13T14:39:52+00:00",
+   "published": "2026-09-07T23:11:12.0000000Z",
    "sources": [
-    "Imovirtual"
+    "Imovirtual",
+    "Supercasa"
    ],
    "title": "APARTAMENTO T2 na COSTA DA CAPARICA A 10 MINUTOS DA PRAIA",
    "typology": 2
@@ -577,7 +558,7 @@
   {
    "area": 66,
    "distance_km": 0.72,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19340984",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImI0a2RydXd2cjZ3bjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.rPZTvtFc7AlEerU3vdM0iu0a7v8tn6PT7B2mO66L0jI/image",
    "lat": 38.64014,
@@ -615,7 +596,7 @@
   {
    "area": 97,
    "distance_km": 0.81,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19337337",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InIybmpsb256ejZzbjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8IryfN1_Jvs6WkAYqOGGg3FySA6XacsDBn0bppeYJbM/image",
    "lat": 38.6384,
@@ -651,14 +632,14 @@
    "typology": 3
   },
   {
-   "area": 67.0,
-   "distance_km": 0.55,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "area": 68,
+   "distance_km": 0.88,
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19336358",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJ0NTl4NDJ5MDlmaTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.04qEHr7jYJFOiXOzQKk09oO3w112Q8VcPINuc-99rRQ/image",
-   "lat": 38.64931156473088,
-   "location": "RUA MANUEL AGRO FERREIRA, Costa de Caparica",
-   "lon": -9.233768934370403,
+   "lat": 38.65237,
+   "location": "Avenida do Mar, Santo António",
+   "lon": -9.2336,
    "members": [
     {
      "agency": "KW Focus Almada",
@@ -677,40 +658,21 @@
      "title": "Apartamento T2 Remodelado com Terraço - O Seu Re",
      "typology": 2,
      "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t2-remodelado-com-terraco-o-seu-re-ID1j8gK"
-    },
-    {
-     "agency": "RE/MAX RE/MAX G4 New Cycle",
-     "approx_location": false,
-     "area": 67.0,
-     "distance_km": 0.55,
-     "image": "https://i.maxwork.pt/l-view/listings/12170/7154422/8904eb64-3dae-4e47-a5e6-0355dc38502a.jpg",
-     "key": "remax:121701540-42",
-     "lat": 38.64931156473088,
-     "location": "RUA MANUEL AGRO FERREIRA, Costa de Caparica",
-     "lon": -9.233768934370403,
-     "price": 370000.0,
-     "published": "2026-05-20T14:35:38.55",
-     "source": "RE/MAX",
-     "source_id": "121701540-42",
-     "title": "Venda apartamento t2 almada costa de caparica",
-     "typology": 2,
-     "url": "https://remax.pt/pt/imoveis/venda-apartamento-t2-almada-costa-de-caparica/121701540-42"
     }
    ],
-   "price": 370000.0,
-   "price_per_m2": 5522,
-   "published": "2026-05-20T14:35:38.55",
+   "price": 380000,
+   "price_per_m2": 5588,
+   "published": "2026-11-04T10:15:09+00:00",
    "sources": [
-    "Imovirtual",
-    "RE/MAX"
+    "Imovirtual"
    ],
-   "title": "Venda apartamento t2 almada costa de caparica",
+   "title": "Apartamento T2 Remodelado com Terraço - O Seu Re",
    "typology": 2
   },
   {
    "area": 82,
    "distance_km": 1.16,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19334090",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZiNzZ6NDJvaGV1OTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.lSUfz-QFmbXq6cjy9Y7H-koUyvaYL_LqKwCH4kDKA_o/image",
    "lat": 38.63663,
@@ -748,7 +710,7 @@
   {
    "area": 74.0,
    "distance_km": 1.19,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19324259",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InMzbnFpNGl4MG9uZzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.boQq3d9r1zti1KUnuj35vvjOQ8SYLhdVokZY_d52Ruc/image",
    "lat": 38.6552116749002,
@@ -805,7 +767,7 @@
   {
    "area": 93,
    "distance_km": 0.41,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19287219",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InFsYzVseGg5Mnh1ODMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.MFp32e37sBt-RS9me-FM-O-mSW1v7BWf33TOiWNOt5o/image",
    "lat": 38.64305,
@@ -862,7 +824,7 @@
   {
    "area": 100,
    "distance_km": 0.75,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19297772",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InNlN3BzMnhzcDRtMzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.7YBJE5avlbGYKtLAU_jKAe49JexLMleacPJzb2oPBTo/image",
    "lat": 38.63884,
@@ -900,7 +862,7 @@
   {
    "area": 83,
    "distance_km": 0.55,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19294607",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjA4bWVkMnh5a3Q2cC1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.rFzmhE4-ewc8A4RA6SiWxkkXi72olo5osISaDzmh36M/image",
    "lat": 38.648766,
@@ -938,7 +900,7 @@
   {
    "area": 54.81,
    "distance_km": 0.78,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19284808",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImVhNGtlYzV4eHUxODEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.oCYXnzForXJje1CNpu-pRA9TN2S3Nh0yHpdC_VywAUo/image",
    "lat": 38.63933,
@@ -995,7 +957,7 @@
   {
    "area": 86,
    "distance_km": 1.5,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19216486",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjRpdjA1ZXFvcnowYzMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.PVMiYaECGRTobmmkOxSaNh8TongCZe4-SeyQmVEEoKg/image",
    "lat": 38.657734,
@@ -1033,7 +995,7 @@
   {
    "area": 90,
    "distance_km": 0.29,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19228270",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjI5amVidjY1NjFkOTItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Yw56oExd4z8sdzJWmCwKV5lMS5uUpF4v0ox84Rp0zk8/image",
    "lat": 38.642212,
@@ -1071,7 +1033,7 @@
   {
    "area": 71,
    "distance_km": 0.5,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19216573",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlienhrcGZmOTFhMDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.z3MqAqHKBdls33n0w-g0pZLyrnJl4_QVnlJ9EC0VmDA/image",
    "lat": 38.649014,
@@ -1109,7 +1071,7 @@
   {
    "area": 48.5,
    "distance_km": 0.37,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19143153",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InNvZ3hwZnp2aG1sYTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.UEbCMSpTPYuzna4AgqkMC8KSfYGiod1xyXdiX28qLCo/image",
    "lat": 38.64388,
@@ -1147,7 +1109,7 @@
   {
    "area": 67.5,
    "distance_km": 0.55,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19156230",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Iml5am1mdDRvN2UxdC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.0-tDnCVMf9Mw_K5tSeb1x_g7sDN8WhnwXWctzfrBlUo/image",
    "lat": 38.64931,
@@ -1171,13 +1133,32 @@
      "title": "Apartamento T2 para venda",
      "typology": 2,
      "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t2-para-venda-ID1inps"
+    },
+    {
+     "agency": "RE/MAX RE/MAX G4 New Cycle",
+     "approx_location": false,
+     "area": 67.0,
+     "distance_km": 0.55,
+     "image": "https://i.maxwork.pt/l-view/listings/12170/7154422/8904eb64-3dae-4e47-a5e6-0355dc38502a.jpg",
+     "key": "remax:121701540-42",
+     "lat": 38.64931156473088,
+     "location": "RUA MANUEL AGRO FERREIRA, Costa de Caparica",
+     "lon": -9.233768934370403,
+     "price": 370000.0,
+     "published": "2026-05-20T14:35:38.55",
+     "source": "RE/MAX",
+     "source_id": "121701540-42",
+     "title": "Venda apartamento t2 almada costa de caparica",
+     "typology": 2,
+     "url": "https://remax.pt/pt/imoveis/venda-apartamento-t2-almada-costa-de-caparica/121701540-42"
     }
    ],
    "price": 370000,
    "price_per_m2": 5481,
-   "published": "2026-05-21T15:10:17+00:00",
+   "published": "2026-05-20T14:35:38.55",
    "sources": [
-    "Imovirtual"
+    "Imovirtual",
+    "RE/MAX"
    ],
    "title": "Apartamento T2 para venda",
    "typology": 2
@@ -1185,7 +1166,7 @@
   {
    "area": 80,
    "distance_km": 1.12,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:18890542",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImV6M3lnZXM0aGJsZC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.tems5AITIKKQ6moBGSmeI2YmjDi7rjzkSTKKnKL1Xx4/image",
    "lat": 38.654655,
@@ -1223,7 +1204,7 @@
   {
    "area": 92,
    "distance_km": 0.54,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:18985169",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjFsbWFpc3A3MHZvMzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.MP0E5NLL3zOTOk-py_Zwnubg86SQ9HL9vyes1VBCIKU/image",
    "lat": 38.64868,
@@ -1261,7 +1242,7 @@
   {
    "area": 78,
    "distance_km": 0.63,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:17161439",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InAwYmZ4NnRlamNzazItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.gHB4NBfOg9-6QxcQusqNae11SYk3_D1VUVhJLvBZzqQ/image",
    "lat": 38.63948,
@@ -1297,51 +1278,15 @@
    "typology": 4
   },
   {
-   "area": 89,
+   "area": 78,
    "distance_km": 0.52,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:9000062401",
    "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-00997",
    "lat": 38.64845,
-   "location": "Rua da Bela Vista - Alcaniça, Caparica",
+   "location": "Praceta João Fragoso - Botequim, Botequim - Regateira - Palhais",
    "lon": -9.23229,
    "members": [
-    {
-     "agency": "Equipa JCJD - Remax Latina II",
-     "approx_location": false,
-     "area": 92,
-     "distance_km": 0.52,
-     "image": null,
-     "key": "imovirtual:9000062401",
-     "lat": 38.64845,
-     "location": "Rua Jerónimo Dias, Santo António",
-     "lon": -9.23229,
-     "price": 400000,
-     "published": "1999-02-29 00:00:01",
-     "source": "Imovirtual",
-     "source_id": "9000062401",
-     "title": "Apartamento T3 Totalmente Remodelado a Estrear - Costa da Caparica",
-     "typology": 3,
-     "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t3-totalmente-remodelado-a-estrear-costa-da-caparica-ID1hXfe"
-    },
-    {
-     "agency": "Vertis - Mediação Imobiliária",
-     "approx_location": false,
-     "area": 89,
-     "distance_km": 0.52,
-     "image": null,
-     "key": "imovirtual:9000062401",
-     "lat": 38.64845,
-     "location": "Rua da Bela Vista - Alcaniça, Caparica",
-     "lon": -9.23229,
-     "price": 280000,
-     "published": "1999-02-29 00:00:01",
-     "source": "Imovirtual",
-     "source_id": "9000062401",
-     "title": "Apartamento T3 no Monte da Caparica - Almada",
-     "typology": 3,
-     "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t3-no-monte-da-caparica-almada-ID1iWDN"
-    },
     {
      "agency": "CENTURY21 Boulevard",
      "approx_location": false,
@@ -1377,41 +1322,22 @@
      "title": "Apartamento T2 no centro da Costa de Caparica  | C0379-00997",
      "typology": 2,
      "url": "https://www.century21.pt/comprar/C0379-00997"
-    },
-    {
-     "agency": null,
-     "approx_location": true,
-     "area": 78,
-     "distance_km": null,
-     "image": null,
-     "key": "supercasa:2276911",
-     "lat": null,
-     "location": "Costa da Caparica",
-     "lon": null,
-     "price": 330000.0,
-     "published": "2026-08-22T09:45:15.0000000Z",
-     "source": "Supercasa",
-     "source_id": "2276911",
-     "title": "Apartamento T2 em Costa da Caparica",
-     "typology": 2,
-     "url": "https://supercasa.pt/venda-apartamento-t2-almada/i2276911"
     }
    ],
-   "price": 280000,
-   "price_per_m2": 3146,
+   "price": 335000,
+   "price_per_m2": 4295,
    "published": "1999-02-29 00:00:01",
    "sources": [
     "Century 21",
-    "Imovirtual",
-    "Supercasa"
+    "Imovirtual"
    ],
-   "title": "Apartamento T3 no Monte da Caparica - Almada",
-   "typology": 3
+   "title": "Apartamento T2 com Arrecadação em Palhais, Charneca da Caparica",
+   "typology": 2
   },
   {
    "area": 95,
    "distance_km": 1.62,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19388053",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5kM256ajdkZWY4ZDEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.GZt11QroIODBAjp_ZzUF5U2twS03S40YqVdCgYaK1D4/image",
    "lat": 38.652706,
@@ -1449,7 +1375,7 @@
   {
    "area": 50,
    "distance_km": 2.55,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19370947",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjVqcDB5NWdpMm05ZTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.LU53h6duGuPywGpgOjqTrvaQ_0HX1ErAz_VSa_LBJFk/image",
    "lat": 38.66471,
@@ -1487,7 +1413,7 @@
   {
    "area": 108,
    "distance_km": 2.4,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19358946",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJnZGN1ZTNlOHVnYS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.ivwrKWO1LP_OVNf0JZDrBS4lzfU1TdRVUg1CkbdDAIg/image",
    "lat": 38.64086,
@@ -1525,7 +1451,7 @@
   {
    "area": 72,
    "distance_km": 1.34,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19299077",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5oNnZtYTcwZm1ucDEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.hxJcBCOCV7OLZBgt5PvRVgZKL2JTFMRYv-m1oNGciPQ/image",
    "lat": 38.652344,
@@ -1563,7 +1489,7 @@
   {
    "area": 75,
    "distance_km": 2.65,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19339944",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InYxOXh4bW1mdHQ4aTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ZczVTDM2CbBW4CkUABMuvg0iP5jayaBjWJXviZz3xY4/image",
    "lat": 38.64368,
@@ -1601,7 +1527,7 @@
   {
    "area": 89,
    "distance_km": 2.48,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19325687",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InUxNG1hZzR4MGZyZDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.mgM84nrVXi37fb-1JKUcwlVJpZOs_NBxK_YffNMU55s/image",
    "lat": 38.646706,
@@ -1658,7 +1584,7 @@
   {
    "area": 116,
    "distance_km": 2.53,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19325416",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InRnNmF1ajlkeTUzbzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.gm4Up8qAn61W7YSSFKxhQYAJ8ffc1g9xQK1MDaIDzWo/image",
    "lat": 38.646122,
@@ -1715,7 +1641,7 @@
   {
    "area": 65,
    "distance_km": 2.55,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19317024",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InNrMXRlMnpzdHFxaTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.dEPOI-JAv__rMYgy-iUNI0mp6pqavNShH-V8Wi-uE8M/image",
    "lat": 38.66471,
@@ -1772,7 +1698,7 @@
   {
    "area": 70,
    "distance_km": 2.57,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19315099",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNibGJvZmtxNXVjcy1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.ysTjAgQNsceR2L4oKXSUuWTh_l8REgLxgdyGxaTfhys/image",
    "lat": 38.667694,
@@ -1810,7 +1736,7 @@
   {
    "area": 98,
    "distance_km": 1.92,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19309354",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRwNDJiZHR0aTNuZDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.dQju3KDYWvAppDKU_SAqWgfdQJ8-LuOk2YF0DmDDqWc/image",
    "lat": 38.6619,
@@ -1848,7 +1774,7 @@
   {
    "area": 92,
    "distance_km": 1.87,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19307472",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Indha2V1ZDFvN3h1djMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.yxbSy9M0Kyh5T8iZL1-7KB-AEdBRmJw5edht5QlevwE/image",
    "lat": 38.657104,
@@ -1886,7 +1812,7 @@
   {
    "area": 89,
    "distance_km": 2.55,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19283401",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImEzNGNwNGdrd3ZjMTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Eb50zGvmrob-hZxNHhAytYP-_sASZu-yQAMBUf9DbFM/image",
    "lat": 38.66471,
@@ -1924,7 +1850,7 @@
   {
    "area": 62.34,
    "distance_km": 1.65,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19274554",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNsOWw1dzU2anN1azEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.zpPKN3zlF9WO0cr4SXAMWUaTCx0xvPfnhyaQPaG4sco/image",
    "lat": 38.648907,
@@ -1966,29 +1892,11 @@
      "title": "Venda apartamento t3 almada costa de caparica",
      "typology": 3,
      "url": "https://remax.pt/pt/imoveis/venda-apartamento-t3-almada-costa-de-caparica/120531405-380"
-    },
-    {
-     "agency": "RE/MAX RE/MAX Siimgroup Loft",
-     "approx_location": false,
-     "area": 65.0,
-     "distance_km": 1.65,
-     "image": "https://i.maxwork.pt/l-view/listings/12053/7236814/66c58565-cdf4-43a3-877e-6842ff63d48c.jpg",
-     "key": "remax:120531405-379",
-     "lat": 38.648906758273256,
-     "location": "Rua José de Santos, Costa de Caparica",
-     "lon": -9.21742344412496,
-     "price": 360000.0,
-     "published": "2026-09-11T15:40:41.823",
-     "source": "RE/MAX",
-     "source_id": "120531405-379",
-     "title": "Venda apartamento t3 almada costa de caparica",
-     "typology": 3,
-     "url": "https://remax.pt/pt/imoveis/venda-apartamento-t3-almada-costa-de-caparica/120531405-379"
     }
    ],
    "price": 360000,
    "price_per_m2": 5775,
-   "published": "2026-09-11T15:40:41.823",
+   "published": "2026-09-11T15:56:04.57",
    "sources": [
     "Imovirtual",
     "RE/MAX"
@@ -1999,7 +1907,7 @@
   {
    "area": 65.78,
    "distance_km": 1.65,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19274553",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Img3dWRmYXIxbmZsYjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.EtqX0QsFhPtpLcs9j4ZADXlBX3SHsmiPf8cYpzuoT6Y/image",
    "lat": 38.648907,
@@ -2023,13 +1931,32 @@
      "title": "Apartamento T3 para venda",
      "typology": 3,
      "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t3-para-venda-ID1iSbT"
+    },
+    {
+     "agency": "RE/MAX RE/MAX Siimgroup Loft",
+     "approx_location": false,
+     "area": 65.0,
+     "distance_km": 1.65,
+     "image": "https://i.maxwork.pt/l-view/listings/12053/7236814/66c58565-cdf4-43a3-877e-6842ff63d48c.jpg",
+     "key": "remax:120531405-379",
+     "lat": 38.648906758273256,
+     "location": "Rua José de Santos, Costa de Caparica",
+     "lon": -9.21742344412496,
+     "price": 360000.0,
+     "published": "2026-09-11T15:40:41.823",
+     "source": "RE/MAX",
+     "source_id": "120531405-379",
+     "title": "Venda apartamento t3 almada costa de caparica",
+     "typology": 3,
+     "url": "https://remax.pt/pt/imoveis/venda-apartamento-t3-almada-costa-de-caparica/120531405-379"
     }
    ],
    "price": 360000,
    "price_per_m2": 5473,
-   "published": "2026-09-12T16:07:19+00:00",
+   "published": "2026-09-11T15:40:41.823",
    "sources": [
-    "Imovirtual"
+    "Imovirtual",
+    "RE/MAX"
    ],
    "title": "Apartamento T3 para venda",
    "typology": 3
@@ -2037,7 +1964,7 @@
   {
    "area": 47.75,
    "distance_km": 1.65,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19274341",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijh5Mjc1dmtxMGZmcS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.NRx8xbP1zvkep2UGrTBjcLZi0iAgdwaWxiV24kvjSpk/image",
    "lat": 38.648907,
@@ -2094,7 +2021,7 @@
   {
    "area": 53.06,
    "distance_km": 1.65,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19274339",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlsOWttcDZuMmdiNC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.ahJ1brv_1bkEXeYG-tcgFhpT19W532DVR6pu8fiAxvE/image",
    "lat": 38.648907,
@@ -2151,7 +2078,7 @@
   {
    "area": 105,
    "distance_km": 2.87,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19096943",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndtZ2NrMm1meDFkcjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.SlFt3YQQZKomhE3hlMet_TzKTGL9TGqjo_nU6TynuXI/image",
    "lat": 38.64206,
@@ -2208,7 +2135,7 @@
   {
    "area": 70,
    "distance_km": 2.92,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:19049802",
    "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5uanQwMXg3cHFhZzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.YVYbZ-DgaDFtDTDaJxILqU_77NVEVDyhXERuS1aiTtU/image",
    "lat": 38.670715,
@@ -2265,7 +2192,7 @@
   {
    "area": 127.0,
    "distance_km": 2.29,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "remax:123021038-63",
    "image": "https://i.maxwork.pt/l-view/listings/12302/7275558/3296aa8a-cdc5-4a22-88c6-f9b9dcf68632.jpg",
    "lat": 38.64341184056844,
@@ -2303,7 +2230,7 @@
   {
    "area": 66.0,
    "distance_km": 2.4,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "remax:125221067-16",
    "image": "https://i.maxwork.pt/l-view/listings/12522/7274175/a1650561-dcff-49fd-8b0b-7059639ff42e.jpg",
    "lat": 38.64042423794806,
@@ -2341,7 +2268,7 @@
   {
    "area": 96.0,
    "distance_km": 0.76,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "remax:122081555-4",
    "image": "https://i.maxwork.pt/l-view/listings/12208/7272375/89d57cec-c838-425f-be64-c51080a5498c.jpg",
    "lat": 38.65140070987593,
@@ -2379,7 +2306,7 @@
   {
    "area": 74.0,
    "distance_km": 2.47,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "remax:123021036-40",
    "image": "https://i.maxwork.pt/l-view/listings/12302/7271402/00dc395c-2596-41cb-b718-541c48696a1f.jpg",
    "lat": 38.64478130660238,
@@ -2417,7 +2344,7 @@
   {
    "area": 57.0,
    "distance_km": 2.55,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "remax:121021490-48",
    "image": "https://i.maxwork.pt/l-view/listings/12102/7248424/3bdd55ab-5fdc-412e-973f-fa95add1ca9a.jpg",
    "lat": 38.66749093362507,
@@ -2455,7 +2382,7 @@
   {
    "area": 65.0,
    "distance_km": 1.23,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "remax:124621068-60",
    "image": "https://i.maxwork.pt/l-view/listings/12462/7189519/bbd97051-2e0c-4a02-a44f-38bbb4425a63.jpg",
    "lat": 38.65553524827456,
@@ -2493,7 +2420,7 @@
   {
    "area": 60.0,
    "distance_km": 0.46,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "remax:125191008-216",
    "image": "https://i.maxwork.pt/l-view/listings/12519/7011390/a5d73f89-1df0-4070-8762-30851b664466.jpg",
    "lat": 38.64361541361916,
@@ -2529,9 +2456,47 @@
    "typology": 2
   },
   {
+   "area": 78,
+   "distance_km": null,
+   "first_seen": "2026-12-13T10:13:26+00:00",
+   "id": "supercasa:2209643",
+   "image": null,
+   "lat": null,
+   "location": "Costa da Caparica",
+   "lon": null,
+   "members": [
+    {
+     "agency": null,
+     "approx_location": true,
+     "area": 78,
+     "distance_km": null,
+     "image": null,
+     "key": "supercasa:2209643",
+     "lat": null,
+     "location": "Costa da Caparica",
+     "lon": null,
+     "price": 370000.0,
+     "published": "2026-05-21T08:53:12.0000000Z",
+     "source": "Supercasa",
+     "source_id": "2209643",
+     "title": "Apartamento T2 em Costa da Caparica",
+     "typology": 2,
+     "url": "https://supercasa.pt/venda-apartamento-t2-almada/i2209643"
+    }
+   ],
+   "price": 370000.0,
+   "price_per_m2": 4744,
+   "published": "2026-05-21T08:53:12.0000000Z",
+   "sources": [
+    "Supercasa"
+   ],
+   "title": "Apartamento T2 em Costa da Caparica",
+   "typology": 2
+  },
+  {
    "area": 100,
    "distance_km": null,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "supercasa:2206717",
    "image": null,
    "lat": null,
@@ -2569,7 +2534,7 @@
   {
    "area": 107,
    "distance_km": null,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "supercasa:2308018",
    "image": null,
    "lat": null,
@@ -2605,47 +2570,9 @@
    "typology": 2
   },
   {
-   "area": 78,
-   "distance_km": null,
-   "first_seen": "2026-12-13T10:04:17+00:00",
-   "id": "supercasa:2209643",
-   "image": null,
-   "lat": null,
-   "location": "Costa da Caparica",
-   "lon": null,
-   "members": [
-    {
-     "agency": null,
-     "approx_location": true,
-     "area": 78,
-     "distance_km": null,
-     "image": null,
-     "key": "supercasa:2209643",
-     "lat": null,
-     "location": "Costa da Caparica",
-     "lon": null,
-     "price": 370000.0,
-     "published": "2026-05-21T08:53:12.0000000Z",
-     "source": "Supercasa",
-     "source_id": "2209643",
-     "title": "Apartamento T2 em Costa da Caparica",
-     "typology": 2,
-     "url": "https://supercasa.pt/venda-apartamento-t2-almada/i2209643"
-    }
-   ],
-   "price": 370000.0,
-   "price_per_m2": 4744,
-   "published": "2026-05-21T08:53:12.0000000Z",
-   "sources": [
-    "Supercasa"
-   ],
-   "title": "Apartamento T2 em Costa da Caparica",
-   "typology": 2
-  },
-  {
    "area": 82,
    "distance_km": null,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "supercasa:2310515",
    "image": null,
    "lat": null,
@@ -2683,7 +2610,7 @@
   {
    "area": 96,
    "distance_km": null,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "supercasa:2300811",
    "image": null,
    "lat": null,
@@ -2721,7 +2648,7 @@
   {
    "area": 106,
    "distance_km": null,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "supercasa:2343293",
    "image": null,
    "lat": null,
@@ -2759,7 +2686,7 @@
   {
    "area": 113,
    "distance_km": null,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "supercasa:2347022",
    "image": null,
    "lat": null,
@@ -2795,9 +2722,47 @@
    "typology": 3
   },
   {
+   "area": 60,
+   "distance_km": null,
+   "first_seen": "2026-12-13T10:13:26+00:00",
+   "id": "supercasa:2293515",
+   "image": null,
+   "lat": null,
+   "location": "Costa da Caparica",
+   "lon": null,
+   "members": [
+    {
+     "agency": null,
+     "approx_location": true,
+     "area": 60,
+     "distance_km": null,
+     "image": null,
+     "key": "supercasa:2293515",
+     "lat": null,
+     "location": "Costa da Caparica",
+     "lon": null,
+     "price": 338000.0,
+     "published": "2026-09-14T17:53:10.0000000Z",
+     "source": "Supercasa",
+     "source_id": "2293515",
+     "title": "Apartamento T2 em Costa da Caparica",
+     "typology": 2,
+     "url": "https://supercasa.pt/venda-apartamento-t2-almada/i2293515"
+    }
+   ],
+   "price": 338000.0,
+   "price_per_m2": 5633,
+   "published": "2026-09-14T17:53:10.0000000Z",
+   "sources": [
+    "Supercasa"
+   ],
+   "title": "Apartamento T2 em Costa da Caparica",
+   "typology": 2
+  },
+  {
    "area": 90,
    "distance_km": null,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "supercasa:2346685",
    "image": null,
    "lat": null,
@@ -2835,7 +2800,7 @@
   {
    "area": 42,
    "distance_km": null,
-   "first_seen": "2026-12-13T10:04:17+00:00",
+   "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "supercasa:2326119",
    "image": null,
    "lat": null,
@@ -2869,7 +2834,45 @@
    ],
    "title": "Apartamento T2 em Costa da Caparica",
    "typology": 2
+  },
+  {
+   "area": 78,
+   "distance_km": null,
+   "first_seen": "2026-12-13T10:13:26+00:00",
+   "id": "supercasa:2276911",
+   "image": null,
+   "lat": null,
+   "location": "Costa da Caparica",
+   "lon": null,
+   "members": [
+    {
+     "agency": null,
+     "approx_location": true,
+     "area": 78,
+     "distance_km": null,
+     "image": null,
+     "key": "supercasa:2276911",
+     "lat": null,
+     "location": "Costa da Caparica",
+     "lon": null,
+     "price": 330000.0,
+     "published": "2026-08-22T09:45:15.0000000Z",
+     "source": "Supercasa",
+     "source_id": "2276911",
+     "title": "Apartamento T2 em Costa da Caparica",
+     "typology": 2,
+     "url": "https://supercasa.pt/venda-apartamento-t2-almada/i2276911"
+    }
+   ],
+   "price": 330000.0,
+   "price_per_m2": 4231,
+   "published": "2026-08-22T09:45:15.0000000Z",
+   "sources": [
+    "Supercasa"
+   ],
+   "title": "Apartamento T2 em Costa da Caparica",
+   "typology": 2
   }
  ],
- "updated": "2026-12-13T10:04:17+00:00"
+ "updated": "2026-12-13T10:13:26+00:00"
 }
