@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from common import haversine_km
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SOURCES = ['imovirtual', 'remax', 'century21', 'supercasa', 'firecrawl']
+SOURCES = ['imovirtual', 'remax', 'century21', 'firecrawl']  # Supercasa is read through Firecrawl (it refuses GitHub's servers)
 
 
 def load(path, default):
@@ -78,12 +78,12 @@ def add_missing_images(listings, cache):
             continue
         ck = 'img:' + l['key']
         if ck not in cache:
-            if 'idealista.' in l['url']:
+            if any(d in l['url'] for d in ('idealista.', 'supercasa.')):
                 continue  # blocks direct requests; Firecrawl gives its photos
             s = s or session()
             try:
                 from common import get
-                h = get(s, l['url'], tries=3).text
+                h = get(s, l['url'], tries=1).text
                 m = re.search(r'<meta[^>]+(?:property|name)=["\']og:image["\'][^>]*content=["\']([^"\']+)', h) or \
                     re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\']og:image', h)
                 if not m:

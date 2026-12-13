@@ -1,11 +1,43 @@
 {
-  "_note": "Search-result pages read through Firecrawl. Each page is one area; listings get an approximate location. Add or remove pages here.",
+  "_note": "Search-result pages read through Firecrawl. Listings get an approximate location and are kept only if their location names a place near Costa da Caparica (near_words).",
   "every_hours": 3,
   "max_pages_per_target": 4,
   "targets": [
-    {"source": "idealista", "url": "https://www.idealista.pt/comprar-casas/almada/costa-da-caparica/", "page": "https://www.idealista.pt/comprar-casas/almada/costa-da-caparica/pagina-{n}"},
-    {"source": "idealista", "url": "https://www.idealista.pt/comprar-casas/almada/caparica-e-trafaria/", "page": "https://www.idealista.pt/comprar-casas/almada/caparica-e-trafaria/pagina-{n}"},
-    {"source": "Trovit", "url": "https://casa.trovit.pt/apartamentos-costa-caparica", "page": "https://casa.trovit.pt/apartamentos-costa-caparica/{n}"},
-    {"source": "Casa Sapo", "url": "https://casa.sapo.pt/comprar-apartamentos/almada/", "page": "https://casa.sapo.pt/comprar-apartamentos/almada/?pn={n}"}
+    {
+      "source": "idealista",
+      "url": "https://www.idealista.pt/comprar-casas/almada/costa-da-caparica/",
+      "page": "https://www.idealista.pt/comprar-casas/almada/costa-da-caparica/pagina-{n}"
+    },
+    {
+      "source": "idealista",
+      "url": "https://www.idealista.pt/comprar-casas/almada/caparica-e-trafaria/",
+      "page": "https://www.idealista.pt/comprar-casas/almada/caparica-e-trafaria/pagina-{n}"
+    },
+    {
+      "source": "Trovit",
+      "url": "https://casa.trovit.pt/apartamentos-costa-caparica",
+      "page": "https://casa.trovit.pt/apartamentos-costa-caparica/{n}"
+    },
+    {
+      "source": "Supercasa",
+      "url": "https://supercasa.pt/comprar-casas/almada/costa-da-caparica",
+      "page": "https://supercasa.pt/comprar-casas/almada/costa-da-caparica/pagina-{n}"
+    }
+  ],
+  "near_words": [
+    "costa da caparica",
+    "costa de caparica",
+    "santo antónio",
+    "santo antonio",
+    "são joão da caparica",
+    "sao joao da caparica",
+    "trafaria",
+    "monte da caparica",
+    "vila nova da caparica",
+    "caparica e trafaria",
+    "funchalinho",
+    "murfacém",
+    "lazarim",
+    "fonte da telha"
   ]
 }

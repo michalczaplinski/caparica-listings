@@ -30,6 +30,11 @@ main{max-width:1200px;margin:auto;padding:8px 16px 40px;display:grid;grid-templa
 .badge{display:inline-block;font-size:11px;font-weight:600;color:#fff;background:var(--new);border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:middle}
 .health{max-width:1200px;margin:auto;padding:0 16px;font-size:12px;color:var(--muted)}
 .health span{margin-right:12px}.ok{color:var(--ok)}.bad{color:var(--bad)}
+.actions{display:flex;justify-content:flex-end;padding:0 12px 10px}
+.rej{font:inherit;font-size:12px;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:6px;padding:3px 10px;cursor:pointer}
+.rej:hover{color:var(--bad);border-color:var(--bad)}
+.card.rejected{opacity:.45}
+.card.rejected .rej{color:var(--text)}
 .empty{grid-column:1/-1;color:var(--muted);padding:40px 0;text-align:center}
 </style>
 </head>
@@ -58,21 +63,33 @@ main{max-width:1200px;margin:auto;padding:8px 16px 40px;display:grid;grid-templa
 <option value="distance_km:asc">Closest first</option>
 </select></label>
 <label class="chk"><input id="newonly" type="checkbox"> New in last 24 h</label>
+<label class="chk"><input id="showrej" type="checkbox"> Show rejected (<span id="rejcount">0</span>)</label>
 </div>
 <main id="list"></main>
 <script>
 const $ = id => document.getElementById(id);
 const fmt = n => n == null ? '–' : n.toLocaleString('pt-PT');
 let data = {listings: []};
+// Rejected flats are remembered in this browser (localStorage), keyed by every site's link to the flat,
+// so a rejection still holds if the flat's group changes or it shows up on another site later.
+const REJ_KEY = 'caparica-rejected-v1';
+let rejected = new Set(JSON.parse(localStorage.getItem(REJ_KEY) || '[]'));
+const saveRej = () => localStorage.setItem(REJ_KEY, JSON.stringify([...rejected]));
+const isRejected = g => g.members.some(m => rejected.has(m.url));
+function toggleReject(id){
+  const g = data.listings.find(x => x.id === id); if (!g) return;
+  if (isRejected(g)) g.members.forEach(m => rejected.delete(m.url)); else g.members.forEach(m => rejected.add(m.url));
+  saveRej(); render();
+}
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => /^https:\/\//.test(u || '') ? u : '#';
 
 function render(){
   const q = $('q').value.trim().toLowerCase(), typ = $('typ').value, src = $('src').value;
   const pmax = +$('pmax').value || Infinity, amin = +$('amin').value || 0, ppm = +$('ppmmax').value || Infinity, dmax = +$('dmax').value || Infinity;
-  const newonly = $('newonly').checked, since = Date.now() - 864e5;
+  const newonly = $('newonly').checked, showrej = $('showrej').checked, since = Date.now() - 864e5;
   const [key, dir] = $('sort').value.split(':');
-  let rows = data.listings.filter(g =>
+  let rows = data.listings.filter(g => (showrej || !isRejected(g)) &&
     (!typ || g.typology == typ) && g.price <= pmax && (amin === 0 || (g.area || 0) >= amin) &&
     (ppm === Infinity || (g.price_per_m2 != null && g.price_per_m2 <= ppm)) &&
     (dmax === Infinity || g.distance_km == null || g.distance_km <= dmax) &&
@@ -86,7 +103,8 @@ function render(){
   $('list').innerHTML = rows.length ? rows.map(g => {
     const isNew = Date.parse(g.first_seen) >= since;
     const dist = g.distance_km != null ? `${g.distance_km} km` : 'location approximate';
-    return `<article class="card">
+    const rej = isRejected(g);
+    return `<article class="card${rej ? ' rejected' : ''}">
       ${g.image ? `<img loading="lazy" src="${esc(safeUrl(g.image))}" alt="">` : '<div class="noimg"></div>'}
       <div class="body">
         <div class="price">${fmt(g.price)} €${isNew ? '<span class="badge">NEW</span>' : ''}</div>
@@ -94,8 +112,10 @@ function render(){
         <div class="title">${esc(g.title)}</div>
         <div class="meta">${esc(g.location || '')} · seen since ${new Date(g.first_seen).toLocaleDateString('pt-PT')}</div>
         <div class="links">${g.members.map(m => `<a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener">${esc(m.source)}${m.agency ? ' · ' + esc(m.agency) : ''}${m.price !== g.price ? ' · ' + fmt(m.price) + ' €' : ''}</a>`).join('')}</div>
-      </div></article>`;
+      </div>
+      <div class="actions"><button class="rej" data-id="${esc(g.id)}">${rej ? 'Undo reject' : 'Reject'}</button></div></article>`;
   }).join('') : '<div class="empty">No flats match these filters.</div>';
+  $('rejcount').textContent = data.listings.filter(isRejected).length;
   $('sub').textContent = `${rows.length} of ${data.listings.length} flats · within ${data.config?.radius_km ?? '?'} km of ${data.config?.center_name ?? 'Costa da Caparica'} · updated ${data.updated ? new Date(data.updated).toLocaleString('pt-PT') : 'never'}`;
 }
 
@@ -107,6 +127,7 @@ fetch('listings.json?' + Date.now()).then(r => r.json()).then(d => {
     `<span class="${h.ok ? 'ok' : 'bad'}">${h.ok ? '●' : '○'} ${esc(h.name || s)}: ${h.ok ? (h.matching ?? 0) + ' matching' : 'failed, showing last known'}</span>`).join('');
   render();
 }).catch(() => { $('sub').textContent = 'No data yet. The first hourly run will fill this page.'; });
+$('list').addEventListener('click', e => { const b = e.target.closest('.rej'); if (b) toggleReject(b.dataset.id); });
 document.querySelectorAll('input,select').forEach(el => el.addEventListener('input', render));
 </script>
 </body>

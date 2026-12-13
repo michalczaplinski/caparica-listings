@@ -72,6 +72,9 @@ def fetch(cfg, cache):
                 pt = (it.get('property_type') or '').lower()
                 if pt and not any(w in pt for w in ('apart', 'duplex', 'penthouse', 'cobertura', 'flat')):
                     continue
+                where = f"{it.get('location') or ''} {it.get('title') or ''}".lower()
+                if 'charneca' in where or (where.strip() and not any(w in where for w in conf['near_words']) and t['source'] != 'idealista'):
+                    continue  # outside the search area (idealista pages are already parish-scoped)
                 price = it.get('price_eur')
                 out.append(listing(source=t['source'], source_id=u.rstrip('/').split('/')[-1] or u, url=u,
                                    title=it.get('title') or '', price=int(price) if price else None,
