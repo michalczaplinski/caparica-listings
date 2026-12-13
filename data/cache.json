@@ -1,0 +1,842 @@
+{
+ "c21:0651-06312": {
+  "area": 89.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=0651-06312",
+  "is_apartment": true,
+  "title": "T3 em Vila Nova da Caparica | Um investimento com espaço para crescer e potencial de rentabilidade de 7% | 0651-06312",
+  "typology": 3
+ },
+ "c21:0739-04278": {
+  "area": 35.6,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=0739-04278",
+  "is_apartment": false,
+  "title": "Garagem para 3 carros com Wc Vila Nova da Caparica | 0739-04278",
+  "typology": null
+ },
+ "c21:0739-04576": {
+  "area": 44.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=0739-04576",
+  "is_apartment": true,
+  "title": "T1 MODERNO E TOTALMENTE REMODELADO NO CENTRO DA COSTA DA CAPARICA  | 0739-04576",
+  "typology": 1
+ },
+ "c21:1769-02389": {
+  "area": 49.22,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=1769-02389",
+  "is_apartment": true,
+  "title": "Apartamento T-1  com arrecadação na Costa da Caparica  | 1769-02389",
+  "typology": null
+ },
+ "c21:C0221-03924": {
+  "area": 55.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0221-03924",
+  "is_apartment": true,
+  "title": "T1 NOVO COM LOGRADOURO | SUSTENTABILIDADE E CONFORTO | TRAFARIA | C0221-03924",
+  "typology": 1
+ },
+ "c21:C0221-03926": {
+  "area": 48.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0221-03926",
+  "is_apartment": true,
+  "title": "APARTAMENTO T1 NOVO | SUSTENTABILIDADE E CONFORTO | TRAFARIA | C0221-03926",
+  "typology": 1
+ },
+ "c21:C0222-06824": {
+  "area": 70.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0222-06824",
+  "is_apartment": true,
+  "title": "T3 com terraço no centro da Trafaria | C0222-06824",
+  "typology": 3
+ },
+ "c21:C0223-09902": {
+  "area": 71.88,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0223-09902",
+  "is_apartment": false,
+  "title": "T2 com Garagem na Costa da Caparica – Conforto, Espaço e Excelente Localização | C0223-09902",
+  "typology": 2
+ },
+ "c21:C0223-10039": {
+  "area": 49.5,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0223-10039",
+  "is_apartment": true,
+  "title": "Apartamento T1, totalmente remodelado | C0223-10039",
+  "typology": 1
+ },
+ "c21:C0223-10199": {
+  "area": 20.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0223-10199",
+  "is_apartment": false,
+  "title": "Estacionamento à venda na Costa da Caparica - 20m²  | C0223-10199",
+  "typology": null
+ },
+ "c21:C0223-10251": {
+  "area": 4.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0223-10251",
+  "is_apartment": false,
+  "title": "Moradia T3+T1 com entradas independentes na Trafaria | C0223-10251",
+  "typology": 3
+ },
+ "c21:C0223-10508": {
+  "area": 42.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0223-10508",
+  "is_apartment": true,
+  "title": "Apartamento T1 com inquilino com contrato vitalício para Investimento | C0223-10508",
+  "typology": 1
+ },
+ "c21:C0242-02653": {
+  "area": null,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0242-02653",
+  "is_apartment": false,
+  "title": "Terrenos rústicos 630 m² em Vila Nova de Caparica  | C0242-02653",
+  "typology": null
+ },
+ "c21:C0246-03636": {
+  "area": 110.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0246-03636",
+  "is_apartment": false,
+  "title": "Moradia T5 em Caparica e Trafaria, Almada - 150.000€ | C0246-03636",
+  "typology": 5
+ },
+ "c21:C0291-00492": {
+  "area": 17.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0291-00492",
+  "is_apartment": false,
+  "title": "Garagem/Box Costa de Caparica | C0291-00492",
+  "typology": null
+ },
+ "c21:C0364-06612": {
+  "area": null,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0364-06612",
+  "is_apartment": false,
+  "title": "QUINTA DA ROSA – VILA NOVA DA CAPARICA | 315 AVOS | GRANDE OPORTUNIDADE DE INVESTIMENTO | C0364-06612",
+  "typology": null
+ },
+ "c21:C0379-00113": {
+  "area": 22.06,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-00113",
+  "is_apartment": false,
+  "title": "Loja no Centro Comercial O Pescador | C0379-00113",
+  "typology": null
+ },
+ "c21:C0379-00778": {
+  "area": 15.56,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-00778",
+  "is_apartment": false,
+  "title": "Lugar de Estacionamento à venda no centro da Costa da Caparica | C0379-00778",
+  "typology": null
+ },
+ "c21:C0379-00925": {
+  "area": 35.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-00925",
+  "is_apartment": true,
+  "title": "Loja convertida em Apartamento T1 com Garagem na Trafaria, Pica Galo | C0379-00925",
+  "typology": 1
+ },
+ "c21:C0379-00989": {
+  "area": 80.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-00989",
+  "is_apartment": false,
+  "title": "Moradia Isolada T4 junta á Praia, Cova do Vapor  | C0379-00989",
+  "typology": 4
+ },
+ "c21:C0379-00997": {
+  "area": 79.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-00997",
+  "is_apartment": true,
+  "title": "Apartamento T2 no centro da Costa de Caparica  | C0379-00997",
+  "typology": 2
+ },
+ "c21:C0379-01001": {
+  "area": 46.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-01001",
+  "is_apartment": false,
+  "title": "Café/Restaurante em Santo António da Caparica, a poucos metros da Praia! | C0379-01001",
+  "typology": null
+ },
+ "c21:C0379-01070": {
+  "area": 18.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-01070",
+  "is_apartment": false,
+  "title": "Garagem Box à Venda em Costa da Caparica, Almada | C0379-01070",
+  "typology": null
+ },
+ "c21:C0379-01094": {
+  "area": 47.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-01094",
+  "is_apartment": true,
+  "title": "T1 remodelado a 5 minutos da praia | Costa da Caparica | C0379-01094",
+  "typology": 1
+ },
+ "c21:C0379-01095": {
+  "area": 31.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-01095",
+  "is_apartment": false,
+  "title": "LOJA C0STA DA CAPARICA JUNTO AO HOTEL DA COSTA | C0379-01095",
+  "typology": null
+ },
+ "c21:C0379-01099": {
+  "area": 43.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-01099",
+  "is_apartment": true,
+  "title": "Apartamento T1 com Vista Mar | Torre das Argolas | C0379-01099",
+  "typology": 1
+ },
+ "c21:C0379-01104": {
+  "area": 465.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-01104",
+  "is_apartment": false,
+  "title": "Terreno Rústico com Vista Mar na Quinta da Raposeira | C0379-01104",
+  "typology": null
+ },
+ "c21:C0379-01115": {
+  "area": 45.2,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-01115",
+  "is_apartment": false,
+  "title": "Viver a poucos passos do mar. Costa da Caparica T1 com garagem | C0379-01115",
+  "typology": 1
+ },
+ "c21:C0379-01123": {
+  "area": null,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-01123",
+  "is_apartment": false,
+  "title": "Terreno no Funchalinho - Costa da Caparica | Tranquilidade, Praia e IC20 à Porta | Ideal para Construir | C0379-01123",
+  "typology": null
+ },
+ "c21:C0379-01124": {
+  "area": null,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-01124",
+  "is_apartment": false,
+  "title": "Terreno no Funchalinho - Costa da Caparica | Tranquilidade, Praia e IC20 à Porta | Ideal para Construir | C0379-01124",
+  "typology": null
+ },
+ "c21:C0379-01125": {
+  "area": null,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-01125",
+  "is_apartment": false,
+  "title": "Terreno no Funchalinho - Costa da Caparica | Tranquilidade, Praia e IC20 à Porta | Ideal para Construir | C0379-01125",
+  "typology": null
+ },
+ "c21:C0379-01126": {
+  "area": null,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-01126",
+  "is_apartment": false,
+  "title": "Terreno no Funchalinho - Costa da Caparica | Tranquilidade, Praia e IC20 à Porta | Ideal para Construir | C0379-01126",
+  "typology": null
+ },
+ "c21:C0410-01410": {
+  "area": 85.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0410-01410",
+  "is_apartment": true,
+  "title": "Apartamento 3 assoalhadas c/ 2 wcs e Arrecadação 2006 | C0410-01410",
+  "typology": null
+ },
+ "c21:C0431-00838": {
+  "area": 13.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0431-00838",
+  "is_apartment": false,
+  "title": "Loja remodelada -  Costa da Caparica | C0431-00838",
+  "typology": null
+ },
+ "c21:C0431-00914": {
+  "area": 124.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0431-00914",
+  "is_apartment": false,
+  "title": "Moradia Familiar T4 Isolada Em Zona Tranquila Na Corvina (Trafaria) | C0431-00914",
+  "typology": 4
+ },
+ "c21:C0442-00805": {
+  "area": 72.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0442-00805",
+  "is_apartment": true,
+  "title": "Magnífico T2 remodelado vista mar em Santo António na Costa da Caparica  | C0442-00805",
+  "typology": 2
+ },
+ "c21:C0475-00508": {
+  "area": null,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0475-00508",
+  "is_apartment": false,
+  "title": "QUINTA DAS CHAVES – VILA NOVA DE CAPARICA | OPORTUNIDADE DE INVESTIMENTO | C0475-00508",
+  "typology": null
+ },
+ "c21:C0483-02054": {
+  "area": 40.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0483-02054",
+  "is_apartment": true,
+  "title": "Apartamento T1 - Santo António da Caparica - Praia | C0483-02054",
+  "typology": 1
+ },
+ "c21:C0483-02079": {
+  "area": 63.65,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0483-02079",
+  "is_apartment": true,
+  "title": "Apartamento T1 com Terraço, Sto António Caparica | C0483-02079",
+  "typology": 1
+ },
+ "c21:C0490-00393": {
+  "area": null,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0490-00393",
+  "is_apartment": false,
+  "title": "Terreno com Casa de Madeira e Vista Panorâmica em Quinta da Raposeira, Caparica | C0490-00393",
+  "typology": null
+ },
+ "c21:C0490-00559": {
+  "area": 46.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0490-00559",
+  "is_apartment": true,
+  "title": "Apartamento Renovado na Trafaria com Luz Natural e Acesso Fácil | C0490-00559",
+  "typology": null
+ },
+ "c21:C0490-00603": {
+  "area": 84.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0490-00603",
+  "is_apartment": false,
+  "title": "Restaurante de cozinha tradicional portuguesa | Quinta de São Macário | C0490-00603",
+  "typology": null
+ },
+ "c21:C0490-00622": {
+  "area": 74.0,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0490-00622",
+  "is_apartment": true,
+  "title": "T2 Em Sto António De Caparica  | C0490-00622",
+  "typology": 2
+ },
+ "c21:C0541-00086": {
+  "area": 49.78,
+  "image": "https://century21.pt/api/og?type=property&amp;reference=C0541-00086",
+  "is_apartment": true,
+  "title": "Apartamento T1, c/ Arrecadação, Charneca da Caparica, Almada | C0541-00086",
+  "typology": 1
+ },
+ "imovirtual:17161439": [
+  38.63948,
+  -9.232489
+ ],
+ "imovirtual:18793156": [
+  38.62947,
+  -9.20535
+ ],
+ "imovirtual:18890542": [
+  38.654655,
+  -9.236081
+ ],
+ "imovirtual:18892305": [
+  38.66173,
+  -9.199952
+ ],
+ "imovirtual:18915710": [
+  38.66057,
+  -9.20198
+ ],
+ "imovirtual:18926307": [
+  38.62128,
+  -9.195651
+ ],
+ "imovirtual:18971985": [
+  38.642,
+  -9.19
+ ],
+ "imovirtual:18976185": [
+  38.642235,
+  -9.190426
+ ],
+ "imovirtual:18985169": [
+  38.64868,
+  -9.232135
+ ],
+ "imovirtual:18989008": [
+  38.59893,
+  -9.177282
+ ],
+ "imovirtual:18996252": [
+  38.62932,
+  -9.2036
+ ],
+ "imovirtual:19049802": [
+  38.670715,
+  -9.231728
+ ],
+ "imovirtual:19051890": [
+  38.623962,
+  -9.202399
+ ],
+ "imovirtual:19055652": [
+  38.64845,
+  -9.23229
+ ],
+ "imovirtual:19074524": [
+  38.64205,
+  -9.190772
+ ],
+ "imovirtual:19096943": [
+  38.64206,
+  -9.202735
+ ],
+ "imovirtual:19120362": [
+  38.6479,
+  -9.189245
+ ],
+ "imovirtual:19143153": [
+  38.64388,
+  -9.23139
+ ],
+ "imovirtual:19150601": [
+  38.64295,
+  -9.23145
+ ],
+ "imovirtual:19156230": [
+  38.64931,
+  -9.233768
+ ],
+ "imovirtual:19170055": [
+  38.64839,
+  -9.23688
+ ],
+ "imovirtual:19193760": [
+  38.650417,
+  -9.1836
+ ],
+ "imovirtual:19200699": [
+  38.666378,
+  -9.192305
+ ],
+ "imovirtual:19213739": [
+  38.666286,
+  -9.192657
+ ],
+ "imovirtual:19216486": [
+  38.657734,
+  -9.239565
+ ],
+ "imovirtual:19216573": [
+  38.649014,
+  -9.234299
+ ],
+ "imovirtual:19220222": [
+  38.66585,
+  -9.19373
+ ],
+ "imovirtual:19224073": [
+  38.642,
+  -9.19
+ ],
+ "imovirtual:19228270": [
+  38.642212,
+  -9.234173
+ ],
+ "imovirtual:19233073": [
+  38.60392,
+  -9.18255
+ ],
+ "imovirtual:19237235": [
+  38.6067,
+  -9.2075
+ ],
+ "imovirtual:19244942": [
+  38.629498,
+  -9.192744
+ ],
+ "imovirtual:19252115": [
+  38.59939,
+  -9.17879
+ ],
+ "imovirtual:19256226": [
+  38.64823,
+  -9.189908
+ ],
+ "imovirtual:19259185": [
+  38.628994,
+  -9.180981
+ ],
+ "imovirtual:19260073": [
+  38.67199,
+  -9.235409
+ ],
+ "imovirtual:19263580": [
+  38.646484,
+  -9.18714
+ ],
+ "imovirtual:19268385": [
+  38.63775,
+  -9.178981
+ ],
+ "imovirtual:19272448": [
+  38.635983,
+  -9.198043
+ ],
+ "imovirtual:19273055": [
+  38.667927,
+  -9.185782
+ ],
+ "imovirtual:19274339": [
+  38.648907,
+  -9.217423
+ ],
+ "imovirtual:19274341": [
+  38.648907,
+  -9.217423
+ ],
+ "imovirtual:19274553": [
+  38.648907,
+  -9.217423
+ ],
+ "imovirtual:19274554": [
+  38.648907,
+  -9.217423
+ ],
+ "imovirtual:19275888": [
+  38.65185,
+  -9.23528
+ ],
+ "imovirtual:19283401": [
+  38.66471,
+  -9.22143
+ ],
+ "imovirtual:19284808": [
+  38.63933,
+  -9.229753
+ ],
+ "imovirtual:19287219": [
+  38.64305,
+  -9.23134
+ ],
+ "imovirtual:19287797": [
+  38.640266,
+  -9.177827
+ ],
+ "imovirtual:19287815": [
+  38.6655,
+  -9.186534
+ ],
+ "imovirtual:19288727": [
+  38.651905,
+  -9.187515
+ ],
+ "imovirtual:19289074": [
+  38.629467,
+  -9.203479
+ ],
+ "imovirtual:19294607": [
+  38.648766,
+  -9.232177
+ ],
+ "imovirtual:19295202": [
+  38.63758,
+  -9.178476
+ ],
+ "imovirtual:19297772": [
+  38.63884,
+  -9.231
+ ],
+ "imovirtual:19299077": [
+  38.652344,
+  -9.223836
+ ],
+ "imovirtual:19299381": [
+  38.656364,
+  -9.196791
+ ],
+ "imovirtual:19302120": [
+  38.673122,
+  -9.206
+ ],
+ "imovirtual:19302580": [
+  38.66495,
+  -9.19031
+ ],
+ "imovirtual:19303195": [
+  38.62972,
+  -9.192862
+ ],
+ "imovirtual:19303646": [
+  38.601795,
+  -9.184988
+ ],
+ "imovirtual:19305265": [
+  38.650257,
+  -9.1848135
+ ],
+ "imovirtual:19307472": [
+  38.657104,
+  -9.22119
+ ],
+ "imovirtual:19308652": [
+  38.673264,
+  -9.18911
+ ],
+ "imovirtual:19308851": [
+  38.64053,
+  -9.229789
+ ],
+ "imovirtual:19309354": [
+  38.6619,
+  -9.235258
+ ],
+ "imovirtual:19309602": [
+  38.66784,
+  -9.18598
+ ],
+ "imovirtual:19310786": [
+  38.626526,
+  -9.191519
+ ],
+ "imovirtual:19311487": [
+  38.63215,
+  -9.20167
+ ],
+ "imovirtual:19313121": [
+  38.668346,
+  -9.186598
+ ],
+ "imovirtual:19313156": [
+  38.672356,
+  -9.190215
+ ],
+ "imovirtual:19314997": [
+  38.66786,
+  -9.18591
+ ],
+ "imovirtual:19315099": [
+  38.667694,
+  -9.237183
+ ],
+ "imovirtual:19317024": [
+  38.66471,
+  -9.22143
+ ],
+ "imovirtual:19318759": [
+  38.627937,
+  -9.200369
+ ],
+ "imovirtual:19320220": [
+  38.608955,
+  -9.188708
+ ],
+ "imovirtual:19320513": [
+  38.620224,
+  -9.195775
+ ],
+ "imovirtual:19324259": [
+  38.655212,
+  -9.23741
+ ],
+ "imovirtual:19325416": [
+  38.646122,
+  -9.20654
+ ],
+ "imovirtual:19325687": [
+  38.646706,
+  -9.207197
+ ],
+ "imovirtual:19326007": [
+  38.648056,
+  -9.186041
+ ],
+ "imovirtual:19326796": [
+  38.672127,
+  -9.232779
+ ],
+ "imovirtual:19330992": [
+  38.672356,
+  -9.190215
+ ],
+ "imovirtual:19331869": [
+  38.632465,
+  -9.181794
+ ],
+ "imovirtual:19331905": [
+  38.632465,
+  -9.181794
+ ],
+ "imovirtual:19332457": [
+  38.66711,
+  -9.189547
+ ],
+ "imovirtual:19334090": [
+  38.63663,
+  -9.226943
+ ],
+ "imovirtual:19334182": [
+  38.629227,
+  -9.183776
+ ],
+ "imovirtual:19334544": [
+  38.65004,
+  -9.18244
+ ],
+ "imovirtual:19335010": [
+  38.66576,
+  -9.187111
+ ],
+ "imovirtual:19336008": [
+  38.66806,
+  -9.18411
+ ],
+ "imovirtual:19336012": [
+  38.66323,
+  -9.20219
+ ],
+ "imovirtual:19336358": [
+  38.65237,
+  -9.2336
+ ],
+ "imovirtual:19336372": [
+  38.63727,
+  -9.17757
+ ],
+ "imovirtual:19336479": [
+  38.62852,
+  -9.1847
+ ],
+ "imovirtual:19337337": [
+  38.6384,
+  -9.2308
+ ],
+ "imovirtual:19337846": [
+  38.66586,
+  -9.18899
+ ],
+ "imovirtual:19337892": [
+  38.6729,
+  -9.23327
+ ],
+ "imovirtual:19338887": [
+  38.659447,
+  -9.198535
+ ],
+ "imovirtual:19339944": [
+  38.64368,
+  -9.20512
+ ],
+ "imovirtual:19340984": [
+  38.64014,
+  -9.22961
+ ],
+ "imovirtual:19341077": [
+  38.65863,
+  -9.20161
+ ],
+ "imovirtual:19344479": [
+  38.65943,
+  -9.19877
+ ],
+ "imovirtual:19349462": [
+  38.62912,
+  -9.19016
+ ],
+ "imovirtual:19350791": [
+  38.66784,
+  -9.18486
+ ],
+ "imovirtual:19353288": [
+  38.66711,
+  -9.189547
+ ],
+ "imovirtual:19354740": [
+  38.62912,
+  -9.19016
+ ],
+ "imovirtual:19355802": [
+  38.6495,
+  -9.234931
+ ],
+ "imovirtual:19355890": [
+  38.67298,
+  -9.23432
+ ],
+ "imovirtual:19356384": [
+  38.647842,
+  -9.189174
+ ],
+ "imovirtual:19356460": [
+  38.65726,
+  -9.238348
+ ],
+ "imovirtual:19357450": [
+  38.647724,
+  -9.189137
+ ],
+ "imovirtual:19357626": [
+  38.628593,
+  -9.180786
+ ],
+ "imovirtual:19358946": [
+  38.64086,
+  -9.20839
+ ],
+ "imovirtual:19360912": [
+  38.60476,
+  -9.181606
+ ],
+ "imovirtual:19361825": [
+  38.646954,
+  -9.18342
+ ],
+ "imovirtual:19363860": [
+  38.659447,
+  -9.198535
+ ],
+ "imovirtual:19367372": [
+  38.65061,
+  -9.1844
+ ],
+ "imovirtual:19368483": [
+  38.65905,
+  -9.19873
+ ],
+ "imovirtual:19369243": [
+  38.643322,
+  -9.231511
+ ],
+ "imovirtual:19369385": [
+  38.6675,
+  -9.187227
+ ],
+ "imovirtual:19370947": [
+  38.66471,
+  -9.22143
+ ],
+ "imovirtual:19371195": [
+  38.620224,
+  -9.195775
+ ],
+ "imovirtual:19377175": [
+  38.62965,
+  -9.19358
+ ],
+ "imovirtual:19377908": [
+  38.66497,
+  -9.189265
+ ],
+ "imovirtual:19378799": [
+  38.66762,
+  -9.1869955
+ ],
+ "imovirtual:19378830": [
+  38.66762,
+  -9.1869955
+ ],
+ "imovirtual:19382510": [
+  38.597027,
+  -9.176217
+ ],
+ "imovirtual:19382643": [
+  38.640812,
+  -9.233975
+ ],
+ "imovirtual:19387164": [
+  38.640488,
+  -9.177074
+ ],
+ "imovirtual:19388053": [
+  38.652706,
+  -9.220122
+ ],
+ "imovirtual:19390844": [
+  38.629536,
+  -9.199995
+ ],
+ "imovirtual:9000062401": [
+  38.64845,
+  -9.23229
+ ]
+}
