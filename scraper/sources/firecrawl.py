@@ -49,7 +49,7 @@ def fetch(cfg, cache):
     key = os.environ.get('FIRECRAWL_API_KEY')
     if not key:
         raise Skip('no FIRECRAWL_API_KEY secret')
-    conf = json.load(open(os.path.join(HERE, 'scraper', 'firecrawl_targets.json')))
+    conf = json.load(open(os.path.join(HERE, 'firecrawl_targets.json')))
     last = cache.get('firecrawl:last_run')
     now = time.time()
     if last and now - last < conf['every_hours'] * 3600 - 600 and not os.environ.get('FIRECRAWL_FORCE'):
