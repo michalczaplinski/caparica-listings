@@ -82,14 +82,16 @@ def add_missing_images(listings, cache):
                 continue  # blocks direct requests; Firecrawl gives its photos
             s = s or session()
             try:
-                h = s.get(l['url'], timeout=30).text
-                m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', h) or \
-                    re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', h)
+                from common import get
+                h = get(s, l['url'], tries=3).text
+                m = re.search(r'<meta[^>]+(?:property|name)=["\']og:image["\'][^>]*content=["\']([^"\']+)', h) or \
+                    re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\']og:image', h)
                 if not m:
+                    print('no og:image on', l['url'])
                     continue
                 cache[ck] = m.group(1).replace('&amp;', '&')
-                time.sleep(1)
-            except Exception:
+            except Exception as e:
+                print('photo lookup failed for', l['url'], e)
                 continue
         l['image'] = cache[ck]
 
