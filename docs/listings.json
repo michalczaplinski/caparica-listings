@@ -9,7 +9,7 @@
  },
  "health": {
   "century21": {
-   "checked": "2026-12-13T10:13:26+00:00",
+   "checked": "2026-12-13T10:36:15+00:00",
    "matching": 5,
    "name": "Century 21",
    "ok": true,
@@ -17,28 +17,26 @@
    "seconds": 0.9
   },
   "imovirtual": {
-   "checked": "2026-12-13T10:13:26+00:00",
+   "checked": "2026-12-13T10:36:15+00:00",
    "matching": 47,
    "name": "Imovirtual",
    "ok": true,
    "raw": 135,
-   "seconds": 6.9
+   "seconds": 6.4
   },
   "remax": {
-   "checked": "2026-12-13T10:13:26+00:00",
+   "checked": "2026-12-13T10:36:15+00:00",
    "matching": 19,
    "name": "RE/MAX",
    "ok": true,
    "raw": 66,
-   "seconds": 1.0
+   "seconds": 0.8
   },
   "supercasa": {
-   "checked": "2026-12-13T10:13:26+00:00",
-   "matching": 17,
-   "name": "Supercasa",
-   "ok": true,
-   "raw": 115,
-   "seconds": 17.0
+   "checked": "2026-12-13T10:36:15+00:00",
+   "error": "RuntimeError: GET https://supercasa.pt/comprar-casas/almada/costa-da-caparica failed: HTTP 500",
+   "name": "supercasa",
+   "ok": false
   }
  },
  "listings": [
@@ -1282,7 +1280,7 @@
    "distance_km": 0.52,
    "first_seen": "2026-12-13T10:13:26+00:00",
    "id": "imovirtual:9000062401",
-   "image": "https://century21.pt/api/og?type=property&amp;reference=C0379-00997",
+   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjU3amtncm53Y3k3MjEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.v2i-y6Sx37trw5mbkOgUwq2pAMOvejfhRlHnv4XJ6LQ/image;s=1200x0;q=80",
    "lat": 38.64845,
    "location": "Praceta João Fragoso - Botequim, Botequim - Regateira - Palhais",
    "lon": -9.23229,
@@ -1292,7 +1290,7 @@
      "approx_location": false,
      "area": 78,
      "distance_km": 0.52,
-     "image": null,
+     "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjU3amtncm53Y3k3MjEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.v2i-y6Sx37trw5mbkOgUwq2pAMOvejfhRlHnv4XJ6LQ/image;s=1200x0;q=80",
      "key": "imovirtual:9000062401",
      "lat": 38.64845,
      "location": "Praceta João Fragoso - Botequim, Botequim - Regateira - Palhais",
@@ -2874,5 +2872,5 @@
    "typology": 2
   }
  ],
- "updated": "2026-12-13T10:13:26+00:00"
+ "updated": "2026-12-13T10:36:15+00:00"
 }
