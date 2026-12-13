@@ -1,0 +1,5 @@
+imovirtual {'ok': True, 'name': 'Imovirtual', 'raw': 217, 'matching': 82, 'seconds': 512.8, 'checked': '2026-12-12T23:53:28+00:00'}
+remax {'ok': True, 'name': 'RE/MAX', 'raw': 66, 'matching': 26, 'seconds': 1.1, 'checked': '2026-12-12T23:53:28+00:00'}
+century21 {'ok': True, 'name': 'Century 21', 'raw': 26, 'matching': 10, 'seconds': 128.3, 'checked': '2026-12-12T23:53:28+00:00'}
+supercasa {'ok': True, 'name': 'Supercasa', 'raw': 115, 'matching': 38, 'seconds': 17.6, 'checked': '2026-12-12T23:53:28+00:00'}
+156 listings -> 114 unique flats, 0 new

@@ -1,0 +1,4 @@
+OK imovirtual: 217 fetched, 83 match, 83/83 with area, 83/83 with coordinates
+OK remax: 66 fetched, 26 match, 26/26 with area, 26/26 with coordinates
+OK century21: 26 fetched, 10 match, 10/10 with area, 10/10 with coordinates
+OK supercasa: 115 fetched, 38 match, 38/38 with area, 0/38 with coordinates
