@@ -51,3 +51,14 @@ def test_not_same_flat():
 def test_match_without_coordinates_is_strict():
     assert similar(L(source='A'), L(source='B', lat=None, lon=None, price=301000, area=81))
     assert not similar(L(source='A'), L(source='B', lat=None, lon=None, price=310000, area=81))
+
+
+def test_grouping_does_not_chain():
+    import run
+    a = L(source='A', source_id='1', price=300000, area=80)
+    b = L(source='B', source_id='2', price=313000, area=80)
+    c = L(source='C', source_id='3', price=326000, area=80)   # matches b but not a
+    for x in (a, b, c):
+        x['key'] = x['source'] + ':' + x['source_id']
+    groups = run.group([a, b, c], {})
+    assert sorted(len(m) for m in groups.values()) == [1, 2]

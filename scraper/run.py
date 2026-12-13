@@ -68,6 +68,28 @@ def similar(a, b):
     return abs(pa - pb) / max(pa, pb) <= 0.02 and (not (a['area'] and b['area']) or abs(a['area'] - b['area']) <= 2)
 
 
+def group(current, k2g):
+    """Groups listings that are the same flat. k2g (listing key -> group id) keeps ids stable between runs."""
+    by_group = {}
+    for l in sorted(current, key=lambda l: (l['key'] not in k2g, l['lat'] is None)):
+        gid = k2g.get(l['key'])
+        if gid is None:
+            # join a group only if this listing matches every flat already in it,
+            # so near-identical neighbours can't chain into one big group
+            best = None
+            for g, members in by_group.items():
+                if all(similar(l, m) for m in members):
+                    diff = min(abs(l['price'] - m['price']) for m in members)
+                    if best is None or diff < best[0]:
+                        best = (diff, g)
+            gid = best[1] if best else None
+        if gid is None:
+            gid = l['key']
+        k2g[l['key']] = gid
+        by_group.setdefault(gid, []).append(l)
+    return by_group
+
+
 def main():
     cfg = config()
     now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat()
@@ -98,19 +120,9 @@ def main():
         print(name, health[name])
 
     # deduplicate: keep existing group ids stable, attach new listings to matching groups
-    k2g = state['key_to_group']
-    by_group = {}
-    for l in sorted(current, key=lambda l: l['key'] not in k2g):
-        gid = k2g.get(l['key'])
-        if gid is None:
-            for g, members in by_group.items():
-                if any(similar(l, m) for m in members):
-                    gid = g
-                    break
-        if gid is None:
-            gid = l['key']
-        k2g[l['key']] = gid
-        by_group.setdefault(gid, []).append(l)
+    # one copy per listing (a portal can return the same ad under two neighbouring parishes)
+    current = list({l['key']: l for l in current}.values())
+    by_group = group(current, state['key_to_group'])
 
     first_run = state['runs'] == 0
     prev_health = state.get('health', {})
