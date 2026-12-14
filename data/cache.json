@@ -307,8 +307,9 @@
   "title": "Apartamento T1, c/ Arrecadação, Charneca da Caparica, Almada | C0541-00086",
   "typology": 1
  },
- "firecrawl:last_run": 1797159105.7051718,
+ "firecrawl:last_run": 1797214067.136117,
  "img:imovirtual:9000062401": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjU3amtncm53Y3k3MjEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.v2i-y6Sx37trw5mbkOgUwq2pAMOvejfhRlHnv4XJ6LQ/image;s=1200x0;q=80",
+ "img:imovirtual:9000062403": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjF2NHBkZmlvYWM0eDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.etp79mgi9z6qwVKeVr-n93sIPp-iW_bskCb5Zby36Vk/image;s=1200x0;q=80",
  "imovirtual:17161439": [
   38.63948,
   -9.232489
@@ -837,7 +838,15 @@
   38.629536,
   -9.199995
  ],
+ "imovirtual:19391226": [
+  38.667786,
+  -9.187783
+ ],
  "imovirtual:9000062401": [
+  38.64845,
+  -9.23229
+ ],
+ "imovirtual:9000062403": [
   38.64845,
   -9.23229
  ]
