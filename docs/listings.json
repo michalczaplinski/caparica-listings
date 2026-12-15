@@ -9,461 +9,101 @@
  },
  "health": {
   "century21": {
-   "checked": "2026-12-14T17:54:25+00:00",
+   "checked": "2026-12-15T14:19:48+00:00",
    "matching": 5,
    "name": "Century 21",
    "ok": true,
-   "raw": 18,
+   "raw": 17,
    "seconds": 1.1
   },
   "firecrawl": {
-   "checked": "2026-12-14T17:54:25+00:00",
-   "matching": 22,
+   "checked": "2026-12-15T14:19:48+00:00",
+   "matching": 11,
    "name": "Firecrawl",
    "ok": true,
-   "raw": 88,
-   "seconds": 645.6
+   "raw": 49,
+   "seconds": 368.1
   },
   "imovirtual": {
-   "checked": "2026-12-14T17:54:25+00:00",
-   "matching": 45,
+   "checked": "2026-12-15T14:19:48+00:00",
+   "matching": 46,
    "name": "Imovirtual",
    "ok": true,
-   "raw": 135,
-   "seconds": 10.8
+   "raw": 136,
+   "seconds": 12.4
   },
   "remax": {
-   "checked": "2026-12-14T17:54:25+00:00",
+   "checked": "2026-12-15T14:19:48+00:00",
    "matching": 20,
    "name": "RE/MAX",
    "ok": true,
    "raw": 66,
-   "seconds": 6.3
+   "seconds": 1.3
   }
  },
  "listings": [
   {
-   "area": 85,
-   "distance_km": null,
-   "first_seen": "2026-12-14T17:54:25+00:00",
-   "id": "firecrawl:idealista:12345678",
-   "image": "https://st3.idealista.pt/static/example-image-url-1.jpg",
-   "lat": null,
-   "location": "Rua da Liberdade, Costa da Caparica",
-   "lon": null,
+   "area": 68,
+   "distance_km": 0.46,
+   "first_seen": "2026-12-15T14:19:48+00:00",
+   "id": "imovirtual:19394226",
+   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNicGkxc2pveDdlYjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ZLT5YF61OsRJTaHGcYoXghwZBi3HWN-U39a7HUoiiq8/image",
+   "lat": 38.647636,
+   "location": "Rua Mestre José Rapaz, Centro",
+   "lon": -9.239211,
    "members": [
     {
-     "agency": "Agência XYZ",
-     "approx_location": true,
-     "area": 85,
-     "distance_km": null,
-     "image": "https://st3.idealista.pt/static/example-image-url-1.jpg",
-     "key": "firecrawl:idealista:12345678",
-     "lat": null,
-     "location": "Rua da Liberdade, Costa da Caparica",
-     "lon": null,
-     "price": 250000,
-     "published": null,
-     "source": "idealista",
-     "source_id": "12345678",
-     "title": "Apartamento de 2 quartos",
+     "agency": "RE/MAX Na Linha",
+     "approx_location": false,
+     "area": 68,
+     "distance_km": 0.46,
+     "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNicGkxc2pveDdlYjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ZLT5YF61OsRJTaHGcYoXghwZBi3HWN-U39a7HUoiiq8/image",
+     "key": "imovirtual:19394226",
+     "lat": 38.647636,
+     "location": "Rua Mestre José Rapaz, Centro",
+     "lon": -9.239211,
+     "price": 385000,
+     "published": "2026-12-15T11:07:26+00:00",
+     "source": "Imovirtual",
+     "source_id": "19394226",
+     "title": "Apartamento T2 para venda",
      "typology": 2,
-     "url": "https://www.idealista.pt/imovel/12345678"
+     "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t2-para-venda-ID1jnk6"
     }
    ],
-   "price": 250000,
-   "price_per_m2": 2941,
-   "published": null,
+   "price": 385000,
+   "price_per_m2": 5662,
+   "published": "2026-12-15T11:07:26+00:00",
    "sources": [
-    "idealista"
+    "Imovirtual"
    ],
-   "title": "Apartamento de 2 quartos",
+   "title": "Apartamento T2 para venda",
    "typology": 2
-  },
-  {
-   "area": 102,
-   "distance_km": null,
-   "first_seen": "2026-12-14T17:54:25+00:00",
-   "id": "firecrawl:idealista:35366683",
-   "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/50/94/7b/338443393.jpg",
-   "lat": null,
-   "location": "Caparica e Trafaria",
-   "lon": null,
-   "members": [
-    {
-     "agency": "Predial Piedense Soc Med Imob Unip Lda",
-     "approx_location": true,
-     "area": 102,
-     "distance_km": null,
-     "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/50/94/7b/338443393.jpg",
-     "key": "firecrawl:idealista:35366683",
-     "lat": null,
-     "location": "Caparica e Trafaria",
-     "lon": null,
-     "price": 285000,
-     "published": null,
-     "source": "idealista",
-     "source_id": "35366683",
-     "title": "Apartamento T3 em Caparica e Trafaria",
-     "typology": 3,
-     "url": "https://www.idealista.pt/imovel/35366683/"
-    }
-   ],
-   "price": 285000,
-   "price_per_m2": 2794,
-   "published": null,
-   "sources": [
-    "idealista"
-   ],
-   "title": "Apartamento T3 em Caparica e Trafaria",
-   "typology": 3
-  },
-  {
-   "area": 95,
-   "distance_km": null,
-   "first_seen": "2026-12-14T17:54:25+00:00",
-   "id": "firecrawl:idealista:35415831",
-   "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/3a/e6/18/332025513.jpg",
-   "lat": null,
-   "location": "Caparica e Trafaria",
-   "lon": null,
-   "members": [
-    {
-     "agency": "RE/MAX Vantagem Sul",
-     "approx_location": true,
-     "area": 95,
-     "distance_km": null,
-     "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/3a/e6/18/332025513.jpg",
-     "key": "firecrawl:idealista:35415831",
-     "lat": null,
-     "location": "Caparica e Trafaria",
-     "lon": null,
-     "price": 275000,
-     "published": null,
-     "source": "idealista",
-     "source_id": "35415831",
-     "title": "Apartamento T3 em Caparica e Trafaria",
-     "typology": 3,
-     "url": "https://www.idealista.pt/imovel/35415831/"
-    }
-   ],
-   "price": 275000,
-   "price_per_m2": 2895,
-   "published": null,
-   "sources": [
-    "idealista"
-   ],
-   "title": "Apartamento T3 em Caparica e Trafaria",
-   "typology": 3
-  },
-  {
-   "area": 95,
-   "distance_km": null,
-   "first_seen": "2026-12-14T17:54:25+00:00",
-   "id": "firecrawl:idealista:35538580",
-   "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/cb/7a/61/339263276.jpg",
-   "lat": null,
-   "location": "Rua dos Três Vales, Caparica e Trafaria",
-   "lon": null,
-   "members": [
-    {
-     "agency": "RE/MAX G4 Ocidental",
-     "approx_location": true,
-     "area": 95,
-     "distance_km": null,
-     "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/cb/7a/61/339263276.jpg",
-     "key": "firecrawl:idealista:35538580",
-     "lat": null,
-     "location": "Rua dos Três Vales, Caparica e Trafaria",
-     "lon": null,
-     "price": 310000,
-     "published": null,
-     "source": "idealista",
-     "source_id": "35538580",
-     "title": "Apartamento T3 na Rua dos Três Vales, Caparica e Trafaria",
-     "typology": 3,
-     "url": "https://www.idealista.pt/imovel/35538580/"
-    }
-   ],
-   "price": 310000,
-   "price_per_m2": 3263,
-   "published": null,
-   "sources": [
-    "idealista"
-   ],
-   "title": "Apartamento T3 na Rua dos Três Vales, Caparica e Trafaria",
-   "typology": 3
-  },
-  {
-   "area": 110,
-   "distance_km": null,
-   "first_seen": "2026-12-14T17:54:25+00:00",
-   "id": "firecrawl:idealista:35108524",
-   "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/93/d9/7c/334640639.jpg",
-   "lat": null,
-   "location": "Avenida da Liberdade, Caparica e Trafaria",
-   "lon": null,
-   "members": [
-    {
-     "agency": "PROSPERITY DISCOVERY",
-     "approx_location": true,
-     "area": 110,
-     "distance_km": null,
-     "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/93/d9/7c/334640639.jpg",
-     "key": "firecrawl:idealista:35108524",
-     "lat": null,
-     "location": "Avenida da Liberdade, Caparica e Trafaria",
-     "lon": null,
-     "price": 260000,
-     "published": null,
-     "source": "idealista",
-     "source_id": "35108524",
-     "title": "Apartamento T3 na Avenida da Liberdade, Caparica e Trafaria",
-     "typology": 3,
-     "url": "https://www.idealista.pt/imovel/35108524/"
-    }
-   ],
-   "price": 260000,
-   "price_per_m2": 2364,
-   "published": null,
-   "sources": [
-    "idealista"
-   ],
-   "title": "Apartamento T3 na Avenida da Liberdade, Caparica e Trafaria",
-   "typology": 3
-  },
-  {
-   "area": 60,
-   "distance_km": null,
-   "first_seen": "2026-12-14T17:54:25+00:00",
-   "id": "firecrawl:Trovit:trovit-PT-6550000789240219252?trovit_type=1&search_terms=apartamentos+costa+caparica",
-   "image": "https://images.trovit.com/v1/eyJrZXkiOiJ0Ml9ub3ZvX2FfNV9taW5fZGFfcHJhaWFfbmFfY29zdGFfZGFfY2FwYXJpY2FfNjU1MDAwMDc4OTI0MDE4NTAxOC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJQVCIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ==",
-   "lat": null,
-   "location": "Costa de Caparica, Município de Almada, Distrito de Setúbal",
-   "lon": null,
-   "members": [
-    {
-     "agency": "PROPERSTAR",
-     "approx_location": true,
-     "area": 60,
-     "distance_km": null,
-     "image": "https://images.trovit.com/v1/eyJrZXkiOiJ0Ml9ub3ZvX2FfNV9taW5fZGFfcHJhaWFfbmFfY29zdGFfZGFfY2FwYXJpY2FfNjU1MDAwMDc4OTI0MDE4NTAxOC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJQVCIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ==",
-     "key": "firecrawl:Trovit:trovit-PT-6550000789240219252?trovit_type=1&search_terms=apartamentos+costa+caparica",
-     "lat": null,
-     "location": "Costa de Caparica, Município de Almada, Distrito de Setúbal",
-     "lon": null,
-     "price": 329000,
-     "published": null,
-     "source": "Trovit",
-     "source_id": "trovit-PT-6550000789240219252?trovit_type=1&search_terms=apartamentos+costa+caparica",
-     "title": "T2 Novo a 5 min da Praia na Costa da Caparica",
-     "typology": 2,
-     "url": "https://casa.trovit.pt/detail/trovit-PT-6550000789240219252?trovit_type=1&search_terms=apartamentos+costa+caparica"
-    }
-   ],
-   "price": 329000,
-   "price_per_m2": 5483,
-   "published": null,
-   "sources": [
-    "Trovit"
-   ],
-   "title": "T2 Novo a 5 min da Praia na Costa da Caparica",
-   "typology": 2
-  },
-  {
-   "area": 78.6,
-   "distance_km": null,
-   "first_seen": "2026-12-14T17:54:25+00:00",
-   "id": "firecrawl:Trovit:trovit-PT-1360003791659275675?trovit_type=1&search_terms=apartamentos+costa+caparica",
-   "image": "https://images.trovit.com/v1/eyJrZXkiOiJhcGFydGFtZW50b19jb3N0YV9kZV9jYXBhcmljYV8xMzYwMDAzNzkxNjU5MjQxNDQxLmpwZyIsImJyYW5kIjoidHJvdml0IiwiY291bnRyeSI6IlBUIiwid2lkdGgiOjY0MCwiaGVpZ2h0Ijo0ODB9",
-   "lat": null,
-   "location": "Costa de Caparica, Município de Almada, Distrito de Setúbal",
-   "lon": null,
-   "members": [
-    {
-     "agency": "IDEALISTA.PT",
-     "approx_location": true,
-     "area": 78.6,
-     "distance_km": null,
-     "image": "https://images.trovit.com/v1/eyJrZXkiOiJhcGFydGFtZW50b19jb3N0YV9kZV9jYXBhcmljYV8xMzYwMDAzNzkxNjU5MjQxNDQxLmpwZyIsImJyYW5kIjoidHJvdml0IiwiY291bnRyeSI6IlBUIiwid2lkdGgiOjY0MCwiaGVpZ2h0Ijo0ODB9",
-     "key": "firecrawl:Trovit:trovit-PT-1360003791659275675?trovit_type=1&search_terms=apartamentos+costa+caparica",
-     "lat": null,
-     "location": "Costa de Caparica, Município de Almada, Distrito de Setúbal",
-     "lon": null,
-     "price": 330000,
-     "published": null,
-     "source": "Trovit",
-     "source_id": "trovit-PT-1360003791659275675?trovit_type=1&search_terms=apartamentos+costa+caparica",
-     "title": "Apartamento, Costa de Caparica",
-     "typology": 2,
-     "url": "https://casa.trovit.pt/detail/trovit-PT-1360003791659275675?trovit_type=1&search_terms=apartamentos+costa+caparica"
-    }
-   ],
-   "price": 330000,
-   "price_per_m2": 4198,
-   "published": null,
-   "sources": [
-    "Trovit"
-   ],
-   "title": "Apartamento, Costa de Caparica",
-   "typology": 2
-  },
-  {
-   "area": 100,
-   "distance_km": null,
-   "first_seen": "2026-12-14T17:54:25+00:00",
-   "id": "firecrawl:Trovit:trovit-PT-8140000774035125522?trovit_type=1&search_terms=apartamentos+costa+caparica",
-   "image": "https://images.trovit.com/v1/eyJrZXkiOiJleGNlbGVudGVfb3BvcnR1bmlkYWRlX25hX2Nvc3RhX2RlX2NhcGFyaWNhXzgxNDAwMDA3NzQwMzUwOTEyODguanBnIiwiYnJhbmQiOiJ0cm92aXQiLCJjb3VudHJ5IjoiUFQiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0=",
-   "lat": null,
-   "location": "Costa de Caparica, Município de Almada, Distrito de Setúbal",
-   "lon": null,
-   "members": [
-    {
-     "agency": "PROPERSTAR",
-     "approx_location": true,
-     "area": 100,
-     "distance_km": null,
-     "image": "https://images.trovit.com/v1/eyJrZXkiOiJleGNlbGVudGVfb3BvcnR1bmlkYWRlX25hX2Nvc3RhX2RlX2NhcGFyaWNhXzgxNDAwMDA3NzQwMzUwOTEyODguanBnIiwiYnJhbmQiOiJ0cm92aXQiLCJjb3VudHJ5IjoiUFQiLCJ3aWR0aCI6NjQwLCJoZWlnaHQiOjQ4MH0=",
-     "key": "firecrawl:Trovit:trovit-PT-8140000774035125522?trovit_type=1&search_terms=apartamentos+costa+caparica",
-     "lat": null,
-     "location": "Costa de Caparica, Município de Almada, Distrito de Setúbal",
-     "lon": null,
-     "price": 355000,
-     "published": null,
-     "source": "Trovit",
-     "source_id": "trovit-PT-8140000774035125522?trovit_type=1&search_terms=apartamentos+costa+caparica",
-     "title": "Excelente oportunidade na Costa de Caparica!",
-     "typology": 3,
-     "url": "https://casa.trovit.pt/detail/trovit-PT-8140000774035125522?trovit_type=1&search_terms=apartamentos+costa+caparica"
-    }
-   ],
-   "price": 355000,
-   "price_per_m2": 3550,
-   "published": null,
-   "sources": [
-    "Trovit"
-   ],
-   "title": "Excelente oportunidade na Costa de Caparica!",
-   "typology": 3
-  },
-  {
-   "area": 107,
-   "distance_km": null,
-   "first_seen": "2026-12-14T02:07:33+00:00",
-   "id": "firecrawl:Trovit:trovit-PT-4990003791227234101?trovit_type=1&search_terms=apartamentos+costa+caparica",
-   "image": "https://imagens.supercasa.pt/Z480x360/OAYES/S5/C6441/P31116474/Tphoto/IDbaccda01-0000-0500-0000-00001aa289a5.jpg.webp",
-   "lat": null,
-   "location": "Praça Nossa Senhora dos Navegantes, Costa da Caparica, Almada",
-   "lon": null,
-   "members": [
-    {
-     "agency": "N/A",
-     "approx_location": true,
-     "area": 107,
-     "distance_km": null,
-     "image": "https://imagens.supercasa.pt/Z480x360/OAYES/S5/C6441/P31116474/Tphoto/IDbaccda01-0000-0500-0000-00001aa289a5.jpg.webp",
-     "key": "firecrawl:Supercasa:i2308018",
-     "lat": null,
-     "location": "Praça Nossa Senhora dos Navegantes, Costa da Caparica, Almada",
-     "lon": null,
-     "price": 395000,
-     "published": null,
-     "source": "Supercasa",
-     "source_id": "i2308018",
-     "title": "Apartamento T2 em Praça Nossa Senhora dos Navegantes, Costa da Caparica, Almada",
-     "typology": 2,
-     "url": "https://supercasa.pt/venda-apartamento-t2-almada/i2308018"
-    }
-   ],
-   "price": 395000,
-   "price_per_m2": 3692,
-   "published": null,
-   "sources": [
-    "Supercasa"
-   ],
-   "title": "Apartamento T2 em Praça Nossa Senhora dos Navegantes, Costa da Caparica, Almada",
-   "typology": 2
-  },
-  {
-   "area": 119,
-   "distance_km": null,
-   "first_seen": "2026-12-13T10:51:37+00:00",
-   "id": "firecrawl:idealista:35420680",
-   "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/7b/68/22/332501867.jpg",
-   "lat": null,
-   "location": "Caparica e Trafaria",
-   "lon": null,
-   "members": [
-    {
-     "agency": "Viver nas Ondas - Mediação Imobiliária",
-     "approx_location": true,
-     "area": 119,
-     "distance_km": null,
-     "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/7b/68/22/332501867.jpg",
-     "key": "firecrawl:idealista:35420680",
-     "lat": null,
-     "location": "Caparica e Trafaria",
-     "lon": null,
-     "price": 324000,
-     "published": null,
-     "source": "idealista",
-     "source_id": "35420680",
-     "title": "Apartamento T3 em Caparica e Trafaria",
-     "typology": 3,
-     "url": "https://www.idealista.pt/imovel/35420680/"
-    }
-   ],
-   "price": 324000,
-   "price_per_m2": 2723,
-   "published": null,
-   "sources": [
-    "idealista"
-   ],
-   "title": "Apartamento T3 em Caparica e Trafaria",
-   "typology": 3
   },
   {
    "area": 71,
-   "distance_km": 0.52,
-   "first_seen": "2026-12-13T10:51:37+00:00",
-   "id": "firecrawl:idealista:34472641",
-   "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/c1/b5/eb/296507025.jpg",
-   "lat": 38.64845,
+   "distance_km": 0.46,
+   "first_seen": "2026-12-15T14:19:48+00:00",
+   "id": "imovirtual:9000062407",
+   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImR4anpzbnU1dW5uNDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.0f1w37GuTtkFvPrfp6jhbNvBFZdX6ggYUXjYBwJqrZE/image;s=1200x0;q=80",
+   "lat": 38.647636,
    "location": "Rua Leopoldo de Almeida - Poço Novo, Marco Cabaço - Vale Cavala",
-   "lon": -9.23229,
+   "lon": -9.239211,
    "members": [
-    {
-     "agency": "Top House Mediação Imobiliaria",
-     "approx_location": true,
-     "area": 70,
-     "distance_km": null,
-     "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/c1/b5/eb/296507025.jpg",
-     "key": "firecrawl:idealista:34472641",
-     "lat": null,
-     "location": "Caparica e Trafaria",
-     "lon": null,
-     "price": 305000,
-     "published": null,
-     "source": "idealista",
-     "source_id": "34472641",
-     "title": "Duplex em Caparica, Caparica e Trafaria",
-     "typology": 2,
-     "url": "https://www.idealista.pt/imovel/34472641/"
-    },
     {
      "agency": "NP-i",
      "approx_location": false,
      "area": 71,
-     "distance_km": 0.52,
+     "distance_km": 0.46,
      "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImR4anpzbnU1dW5uNDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.0f1w37GuTtkFvPrfp6jhbNvBFZdX6ggYUXjYBwJqrZE/image;s=1200x0;q=80",
-     "key": "imovirtual:9000062405",
-     "lat": 38.64845,
+     "key": "imovirtual:9000062407",
+     "lat": 38.647636,
      "location": "Rua Leopoldo de Almeida - Poço Novo, Marco Cabaço - Vale Cavala",
-     "lon": -9.23229,
+     "lon": -9.239211,
      "price": 299000,
      "published": "1999-02-29 00:00:01",
      "source": "Imovirtual",
-     "source_id": "9000062405",
+     "source_id": "9000062407",
      "title": "Apartamento T2 em Excelente Estado | Charneca da Caparica",
      "typology": 2,
      "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t2-em-excelente-estado-charneca-da-caparica-ID1jmRu"
@@ -473,124 +113,123 @@
    "price_per_m2": 4211,
    "published": "1999-02-29 00:00:01",
    "sources": [
-    "Imovirtual",
-    "idealista"
+    "Imovirtual"
    ],
    "title": "Apartamento T2 em Excelente Estado | Charneca da Caparica",
    "typology": 2
   },
   {
-   "area": 93,
+   "area": 78,
    "distance_km": null,
-   "first_seen": "2026-12-13T10:51:37+00:00",
-   "id": "firecrawl:idealista:35424402",
-   "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/0e/b1/a2/326327856.jpg",
+   "first_seen": "2026-12-15T14:19:48+00:00",
+   "id": "firecrawl:Trovit:trovit-PT-6160001790276825424?trovit_type=1&search_terms=apartamentos+costa+caparica",
+   "image": "https://images.trovit.com/v1/eyJrZXkiOiJhcGFydGFtZW50b190Ml9lbV9jb3N0YV9kYV9jYXBhcmljYV82MTYwMDAxNzk1MjA3Njc5MTE5MC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJQVCIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ==",
    "lat": null,
-   "location": "Praça Mário Dionísio, Caparica e Trafaria",
+   "location": "Costa da Caparica, Município de Almada, Distrito de Setúbal",
    "lon": null,
    "members": [
     {
-     "agency": "ERA Laranjeiro",
+     "agency": "SUPERCASA",
      "approx_location": true,
-     "area": 93,
+     "area": 78,
      "distance_km": null,
-     "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/0e/b1/a2/326327856.jpg",
-     "key": "firecrawl:idealista:35424402",
+     "image": "https://images.trovit.com/v1/eyJrZXkiOiJhcGFydGFtZW50b190Ml9lbV9jb3N0YV9kYV9jYXBhcmljYV82MTYwMDAxNzk1MjA3Njc5MTE5MC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJQVCIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ==",
+     "key": "firecrawl:Trovit:trovit-PT-6160001790276825424?trovit_type=1&search_terms=apartamentos+costa+caparica",
      "lat": null,
-     "location": "Praça Mário Dionísio, Caparica e Trafaria",
+     "location": "Costa da Caparica, Município de Almada, Distrito de Setúbal",
      "lon": null,
-     "price": 299900,
+     "price": 330000,
      "published": null,
-     "source": "idealista",
-     "source_id": "35424402",
-     "title": "Apartamento T3 na Praça Mário Dionísio, Caparica e Trafaria",
-     "typology": 3,
-     "url": "https://www.idealista.pt/imovel/35424402/"
-    }
-   ],
-   "price": 299900,
-   "price_per_m2": 3225,
-   "published": null,
-   "sources": [
-    "idealista"
-   ],
-   "title": "Apartamento T3 na Praça Mário Dionísio, Caparica e Trafaria",
-   "typology": 3
-  },
-  {
-   "area": 93,
-   "distance_km": null,
-   "first_seen": "2026-12-13T10:51:37+00:00",
-   "id": "firecrawl:idealista:35520846",
-   "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/83/e6/02/334319943.jpg",
-   "lat": null,
-   "location": "Praça Aristides Mendes, 4, Caparica e Trafaria",
-   "lon": null,
-   "members": [
-    {
-     "agency": "CENTURY 21 P.M. Paiva & Associados",
-     "approx_location": true,
-     "area": 93,
-     "distance_km": null,
-     "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/83/e6/02/334319943.jpg",
-     "key": "firecrawl:idealista:35520846",
-     "lat": null,
-     "location": "Praça Aristides Mendes, 4, Caparica e Trafaria",
-     "lon": null,
-     "price": 300000,
-     "published": null,
-     "source": "idealista",
-     "source_id": "35520846",
-     "title": "Apartamento T3 na Praça Aristides Mendes, 4, Caparica e Trafaria",
-     "typology": 3,
-     "url": "https://www.idealista.pt/imovel/35520846/"
-    }
-   ],
-   "price": 300000,
-   "price_per_m2": 3226,
-   "published": null,
-   "sources": [
-    "idealista"
-   ],
-   "title": "Apartamento T3 na Praça Aristides Mendes, 4, Caparica e Trafaria",
-   "typology": 3
-  },
-  {
-   "area": 71,
-   "distance_km": null,
-   "first_seen": "2026-12-13T10:51:37+00:00",
-   "id": "firecrawl:idealista:35520895",
-   "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/33/54/56/335905039.jpg",
-   "lat": null,
-   "location": "Praça Aristides Mendes, 4, Caparica e Trafaria",
-   "lon": null,
-   "members": [
-    {
-     "agency": "CENTURY 21 P.M. Paiva & Associados",
-     "approx_location": true,
-     "area": 71,
-     "distance_km": null,
-     "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/33/54/56/335905039.jpg",
-     "key": "firecrawl:idealista:35520895",
-     "lat": null,
-     "location": "Praça Aristides Mendes, 4, Caparica e Trafaria",
-     "lon": null,
-     "price": 280000,
-     "published": null,
-     "source": "idealista",
-     "source_id": "35520895",
-     "title": "Apartamento T2 na Praça Aristides Mendes, 4, Caparica e Trafaria",
+     "source": "Trovit",
+     "source_id": "trovit-PT-6160001790276825424?trovit_type=1&search_terms=apartamentos+costa+caparica",
+     "title": "Apartamento T2 em Costa da Caparica",
      "typology": 2,
-     "url": "https://www.idealista.pt/imovel/35520895/"
+     "url": "https://casa.trovit.pt/detail/trovit-PT-6160001790276825424?trovit_type=1&search_terms=apartamentos+costa+caparica"
     }
    ],
-   "price": 280000,
-   "price_per_m2": 3944,
+   "price": 330000,
+   "price_per_m2": 4231,
    "published": null,
    "sources": [
-    "idealista"
+    "Trovit"
    ],
-   "title": "Apartamento T2 na Praça Aristides Mendes, 4, Caparica e Trafaria",
+   "title": "Apartamento T2 em Costa da Caparica",
+   "typology": 2
+  },
+  {
+   "area": 75,
+   "distance_km": null,
+   "first_seen": "2026-12-15T14:19:48+00:00",
+   "id": "firecrawl:Trovit:trovit-PT-4620003686124718181?trovit_type=1&search_terms=apartamentos+costa+caparica",
+   "image": "https://images.trovit.com/v1/eyJKdHMiOiJvc21vdGV3aXMtcGFpc3NoYWdlIn0=",
+   "lat": null,
+   "location": "Costa da Caparica, Município de Almada, Distrito de Setúbal",
+   "lon": null,
+   "members": [
+    {
+     "agency": "Sublime Imóveis",
+     "approx_location": true,
+     "area": 75,
+     "distance_km": null,
+     "image": "https://images.trovit.com/v1/eyJKdHMiOiJvc21vdGV3aXMtcGFpc3NoYWdlIn0=",
+     "key": "firecrawl:Trovit:trovit-PT-4620003686124718181?trovit_type=1&search_terms=apartamentos+costa+caparica",
+     "lat": null,
+     "location": "Costa da Caparica, Município de Almada, Distrito de Setúbal",
+     "lon": null,
+     "price": 399000,
+     "published": null,
+     "source": "Trovit",
+     "source_id": "trovit-PT-4620003686124718181?trovit_type=1&search_terms=apartamentos+costa+caparica",
+     "title": "Apartamento com Varanda, Costa de Caparica",
+     "typology": 2,
+     "url": "https://casa.trovit.pt/detail/trovit-PT-4620003686124718181?trovit_type=1&search_terms=apartamentos+costa+caparica"
+    }
+   ],
+   "price": 399000,
+   "price_per_m2": 5320,
+   "published": null,
+   "sources": [
+    "Trovit"
+   ],
+   "title": "Apartamento com Varanda, Costa de Caparica",
+   "typology": 2
+  },
+  {
+   "area": 75,
+   "distance_km": null,
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "id": "firecrawl:Trovit:trovit-PT-4620003792782459220?trovit_type=1&search_terms=apartamentos+costa+caparica",
+   "image": "https://images.trovit.com/v1/eyJrZXkiOiJhcGFydGFtZW50b19jb3N0YV9kZV9jYXBhcmljYV80MzMwMDAyNzc2Mjc5OTM2NjQ4LmpwZyIsImJyYW5kIjoidHJvdml0IiwiY291bnRyeSI6IlBUIiwid2lkdGgiOjY0MCwiaGVpZ2h0Ijo0ODB9",
+   "lat": null,
+   "location": "Costa da Caparica, Município de Almada, Distrito de Setúbal",
+   "lon": null,
+   "members": [
+    {
+     "agency": "IDEALISTA.PT",
+     "approx_location": true,
+     "area": 75,
+     "distance_km": null,
+     "image": "https://images.trovit.com/v1/eyJrZXkiOiJhcGFydGFtZW50b19jb3N0YV9kZV9jYXBhcmljYV80MzMwMDAyNzc2Mjc5OTM2NjQ4LmpwZyIsImJyYW5kIjoidHJvdml0IiwiY291bnRyeSI6IlBUIiwid2lkdGgiOjY0MCwiaGVpZ2h0Ijo0ODB9",
+     "key": "firecrawl:Trovit:trovit-PT-4620003792782459220?trovit_type=1&search_terms=apartamentos+costa+caparica",
+     "lat": null,
+     "location": "Costa da Caparica, Município de Almada, Distrito de Setúbal",
+     "lon": null,
+     "price": 380000,
+     "published": null,
+     "source": "Trovit",
+     "source_id": "trovit-PT-4620003792782459220?trovit_type=1&search_terms=apartamentos+costa+caparica",
+     "title": "Apartamento, Costa de Caparica",
+     "typology": 2,
+     "url": "https://casa.trovit.pt/detail/trovit-PT-4620003792782459220?trovit_type=1&search_terms=apartamentos+costa+caparica"
+    }
+   ],
+   "price": 380000,
+   "price_per_m2": 5067,
+   "published": null,
+   "sources": [
+    "Trovit"
+   ],
+   "title": "Apartamento, Costa de Caparica",
    "typology": 2
   },
   {
@@ -617,7 +256,7 @@
      "published": null,
      "source": "Trovit",
      "source_id": "trovit-PT-6530000790449912408?trovit_type=1&search_terms=apartamentos+costa+caparica",
-     "title": "Apartamento em Costa de Caparica",
+     "title": "Apartamento T2, em Santo António, REMODELADO",
      "typology": 2,
      "url": "https://casa.trovit.pt/detail/trovit-PT-6530000790449912408?trovit_type=1&search_terms=apartamentos+costa+caparica"
     }
@@ -628,7 +267,83 @@
    "sources": [
     "Trovit"
    ],
-   "title": "Apartamento em Costa de Caparica",
+   "title": "Apartamento T2, em Santo António, REMODELADO",
+   "typology": 2
+  },
+  {
+   "area": 75,
+   "distance_km": null,
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "id": "firecrawl:Trovit:trovit-PT-3450000777662738495?trovit_type=1&search_terms=apartamentos+costa+caparica",
+   "image": "https://images.trovit.com/v1/eyJrZXkiOiJ0Ml9yZW5vdmFkb19zYW50b19hbnRvbmlvX2RhX2NhcGFyaWNhX2FfNV9taW5fZGFfcHJhaWFfMTE3MDAwMDc3ODUyNjczMzIxMC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJQVCIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ==",
+   "lat": null,
+   "location": "Costa de Caparica, Município de Almada, Distrito de Setúbal",
+   "lon": null,
+   "members": [
+    {
+     "agency": "PROPERSTAR",
+     "approx_location": true,
+     "area": 75,
+     "distance_km": null,
+     "image": "https://images.trovit.com/v1/eyJrZXkiOiJ0Ml9yZW5vdmFkb19zYW50b19hbnRvbmlvX2RhX2NhcGFyaWNhX2FfNV9taW5fZGFfcHJhaWFfMTE3MDAwMDc3ODUyNjczMzIxMC5qcGciLCJicmFuZCI6InRyb3ZpdCIsImNvdW50cnkiOiJQVCIsIndpZHRoIjo2NDAsImhlaWdodCI6NDgwfQ==",
+     "key": "firecrawl:Trovit:trovit-PT-3450000777662738495?trovit_type=1&search_terms=apartamentos+costa+caparica",
+     "lat": null,
+     "location": "Costa de Caparica, Município de Almada, Distrito de Setúbal",
+     "lon": null,
+     "price": 335000,
+     "published": null,
+     "source": "Trovit",
+     "source_id": "trovit-PT-3450000777662738495?trovit_type=1&search_terms=apartamentos+costa+caparica",
+     "title": "T2 Renovado Santo António da Caparica A 5 min da Praia",
+     "typology": 2,
+     "url": "https://casa.trovit.pt/detail/trovit-PT-3450000777662738495?trovit_type=1&search_terms=apartamentos+costa+caparica"
+    }
+   ],
+   "price": 335000,
+   "price_per_m2": 4467,
+   "published": null,
+   "sources": [
+    "Trovit"
+   ],
+   "title": "T2 Renovado Santo António da Caparica A 5 min da Praia",
+   "typology": 2
+  },
+  {
+   "area": 79,
+   "distance_km": null,
+   "first_seen": "2026-12-13T10:51:37+00:00",
+   "id": "firecrawl:Trovit:trovit-PT-3010000791573205854?trovit_type=1&search_terms=apartamentos+costa+caparica",
+   "image": "https://images.trovit.com/v1/eyJrZXkiOiJhcGFydGFtZW50b190Ml9qdW50b19hb19tYXJfZW1fc2FudG9fYW50b25pb19kYV9jYXBhcmljYV8zMDEwMDAwNzkxNTczMTcxNjIwLmpwZyIsImJyYW5kIjoidHJvdml0IiwiY291bnRyeSI6IlBUIiwid2lkdGgiOjY0MCwiaGVpZ2h0Ijo0ODB9",
+   "lat": null,
+   "location": "Costa de Caparica, Município de Almada, Distrito de Setúbal",
+   "lon": null,
+   "members": [
+    {
+     "agency": "PROPERSTAR",
+     "approx_location": true,
+     "area": 79,
+     "distance_km": null,
+     "image": "https://images.trovit.com/v1/eyJrZXkiOiJhcGFydGFtZW50b190Ml9qdW50b19hb19tYXJfZW1fc2FudG9fYW50b25pb19kYV9jYXBhcmljYV8zMDEwMDAwNzkxNTczMTcxNjIwLmpwZyIsImJyYW5kIjoidHJvdml0IiwiY291bnRyeSI6IlBUIiwid2lkdGgiOjY0MCwiaGVpZ2h0Ijo0ODB9",
+     "key": "firecrawl:Trovit:trovit-PT-3010000791573205854?trovit_type=1&search_terms=apartamentos+costa+caparica",
+     "lat": null,
+     "location": "Costa de Caparica, Município de Almada, Distrito de Setúbal",
+     "lon": null,
+     "price": 330000,
+     "published": null,
+     "source": "Trovit",
+     "source_id": "trovit-PT-3010000791573205854?trovit_type=1&search_terms=apartamentos+costa+caparica",
+     "title": "Apartamento T2 junto ao mar, em Santo António da Caparica",
+     "typology": 2,
+     "url": "https://casa.trovit.pt/detail/trovit-PT-3010000791573205854?trovit_type=1&search_terms=apartamentos+costa+caparica"
+    }
+   ],
+   "price": 330000,
+   "price_per_m2": 4177,
+   "published": null,
+   "sources": [
+    "Trovit"
+   ],
+   "title": "Apartamento T2 junto ao mar, em Santo António da Caparica",
    "typology": 2
   },
   {
@@ -638,18 +353,18 @@
    "id": "firecrawl:Trovit:trovit-PT-6730002761846651980?trovit_type=1&search_terms=apartamentos+costa+caparica",
    "image": "https://imagens.supercasa.pt/Z480x360/OAYES/S5/C4666/P30179694/Tphoto/ID6e81cc01-0000-0500-0000-00001ad9f295.jpg.webp",
    "lat": null,
-   "location": "Costa da Caparica",
+   "location": "Costa da Caparica, Almada",
    "lon": null,
    "members": [
     {
-     "agency": "SUPERCASA",
+     "agency": "SuperCasa",
      "approx_location": true,
      "area": 78,
      "distance_km": null,
      "image": "https://imagens.supercasa.pt/Z480x360/OAYES/S5/C4666/P30179694/Tphoto/ID6e81cc01-0000-0500-0000-00001ad9f295.jpg.webp",
      "key": "firecrawl:Supercasa:i2209643",
      "lat": null,
-     "location": "Costa da Caparica",
+     "location": "Costa da Caparica, Almada",
      "lon": null,
      "price": 370000,
      "published": null,
@@ -674,17 +389,17 @@
    "distance_km": null,
    "first_seen": "2026-12-13T10:51:37+00:00",
    "id": "firecrawl:idealista:35388919",
-   "image": "https://imagens.supercasa.pt/Z480x360/OAYES/S5/C5287/P26535176/Tphoto/ID08e59401-0000-0500-0000-00001ac053c6.jpg",
+   "image": "https://imagens.supercasa.pt/Z480x360/OAYES/S5/C5304/P31604364/Tphoto/ID8c3ee201-0000-0500-0000-00001b1aee6b.jpg.webp",
    "lat": null,
    "location": "Rua António Pinheiro, Costa da Caparica, Almada",
    "lon": null,
    "members": [
     {
-     "agency": "SUPERCASA",
+     "agency": "SuperCasa",
      "approx_location": true,
      "area": 100,
      "distance_km": null,
-     "image": "https://imagens.supercasa.pt/Z480x360/OAYES/S5/C5287/P26535176/Tphoto/ID08e59401-0000-0500-0000-00001ac053c6.jpg",
+     "image": "https://imagens.supercasa.pt/Z480x360/OAYES/S5/C5304/P31604364/Tphoto/ID8c3ee201-0000-0500-0000-00001b1aee6b.jpg.webp",
      "key": "firecrawl:Supercasa:i2206717",
      "lat": null,
      "location": "Rua António Pinheiro, Costa da Caparica, Almada",
@@ -926,14 +641,14 @@
      "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t2-totalmente-remodelado-em-santo-antonio-costa-da-ca-ID1ir0r"
     },
     {
-     "agency": "SUPERCASA",
+     "agency": "SuperCasa",
      "approx_location": true,
      "area": 74,
      "distance_km": null,
      "image": "https://imagens.supercasa.pt/Z480x360/OAYES/S5/C2220/P29778790/Tphoto/ID6663c601-0000-0500-0000-00001b1b6485.jpg.webp",
      "key": "firecrawl:Supercasa:i2219142",
      "lat": null,
-     "location": "Santo António, Costa da Caparica",
+     "location": "Costa da Caparica, Almada",
      "lon": null,
      "price": 315000,
      "published": null,
@@ -1057,32 +772,13 @@
      "title": "APARTAMENTO T2 na COSTA DA CAPARICA A 10 MINUTOS DA PRAIA",
      "typology": 2,
      "url": "https://www.imovirtual.com/pt/anuncio/apartamento-t2-na-costa-da-caparica-a-10-minutos-da-praia-ID1jdkm"
-    },
-    {
-     "agency": "SUPERCASA",
-     "approx_location": true,
-     "area": 74,
-     "distance_km": null,
-     "image": "https://imagens.supercasa.pt/Z480x360/OAYES/S5/C5304/P30977291/Tphoto/ID0badd801-0000-0500-0000-00001a50d59f.jpg",
-     "key": "firecrawl:Supercasa:i2288833",
-     "lat": null,
-     "location": "Costa da Caparica",
-     "lon": null,
-     "price": 360000,
-     "published": null,
-     "source": "Supercasa",
-     "source_id": "i2288833",
-     "title": "Apartamento T2 em Costa da Caparica, Almada",
-     "typology": 2,
-     "url": "https://supercasa.pt/venda-apartamento-t2-almada/i2288833"
     }
    ],
    "price": 360000,
    "price_per_m2": 4898,
    "published": "2026-11-13T14:39:52+00:00",
    "sources": [
-    "Imovirtual",
-    "Supercasa"
+    "Imovirtual"
    ],
    "title": "APARTAMENTO T2 na COSTA DA CAPARICA A 10 MINUTOS DA PRAIA",
    "typology": 2
@@ -2159,13 +1855,32 @@
      "title": "T2 com Terraço e Vista Rio | Trafaria",
      "typology": 2,
      "url": "https://www.imovirtual.com/pt/anuncio/t2-com-terraco-e-vista-rio-trafaria-ID1j3eU"
+    },
+    {
+     "agency": "OAYES",
+     "approx_location": true,
+     "area": 63,
+     "distance_km": null,
+     "image": "https://imagens.supercasa.pt/Z480x360/OAYES/S5/C10197/P30070706/Tphoto/IDb2d7ca01-0000-0500-0000-00001960fb6b.jpg",
+     "key": "firecrawl:Supercasa:i2202237",
+     "lat": null,
+     "location": "Praça 9 de Julho, Costa da Caparica",
+     "lon": null,
+     "price": 364900,
+     "published": null,
+     "source": "Supercasa",
+     "source_id": "i2202237",
+     "title": "Apartamento T2 em Costa da Caparica, Almada",
+     "typology": 2,
+     "url": "https://supercasa.pt/venda-apartamento-t2-almada/i2202237"
     }
    ],
    "price": 359000,
    "price_per_m2": 5523,
    "published": "2026-10-21T13:15:43+00:00",
    "sources": [
-    "Imovirtual"
+    "Imovirtual",
+    "Supercasa"
    ],
    "title": "T2 com Terraço e Vista Rio | Trafaria",
    "typology": 2
@@ -2691,32 +2406,13 @@
      "title": "Venda apartamento t2 almada caparica e trafaria",
      "typology": 2,
      "url": "https://remax.pt/pt/imoveis/venda-apartamento-t2-almada-caparica-e-trafaria/123021038-63"
-    },
-    {
-     "agency": "Remax Summit",
-     "approx_location": true,
-     "area": 127,
-     "distance_km": null,
-     "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/b7/74/ff/339193914.jpg",
-     "key": "firecrawl:idealista:35536671",
-     "lat": null,
-     "location": "Rua João da Silva Marques, Caparica e Trafaria",
-     "lon": null,
-     "price": 350000,
-     "published": null,
-     "source": "idealista",
-     "source_id": "35536671",
-     "title": "Apartamento T2 na Rua João da Silva Marques, Caparica e Trafaria",
-     "typology": 2,
-     "url": "https://www.idealista.pt/imovel/35536671/"
     }
    ],
    "price": 350000.0,
    "price_per_m2": 2756,
    "published": "2026-12-11T16:31:10.77",
    "sources": [
-    "RE/MAX",
-    "idealista"
+    "RE/MAX"
    ],
    "title": "Venda apartamento t2 almada caparica e trafaria",
    "typology": 2
@@ -2824,32 +2520,13 @@
      "title": "Venda apartamento t2 almada caparica e trafaria",
      "typology": 2,
      "url": "https://remax.pt/pt/imoveis/venda-apartamento-t2-almada-caparica-e-trafaria/123021036-40"
-    },
-    {
-     "agency": "KW Focus",
-     "approx_location": true,
-     "area": 73,
-     "distance_km": null,
-     "image": "https://img4.idealista.pt/blur/480_360_mq/0/id.pro.pt.image.master/da/60/45/338814242.jpg",
-     "key": "firecrawl:idealista:35429596",
-     "lat": null,
-     "location": "Caparica e Trafaria",
-     "lon": null,
-     "price": 320000,
-     "published": null,
-     "source": "idealista",
-     "source_id": "35429596",
-     "title": "Apartamento T2 em Caparica e Trafaria",
-     "typology": 2,
-     "url": "https://www.idealista.pt/imovel/35429596/"
     }
    ],
    "price": 320000.0,
    "price_per_m2": 4324,
    "published": "2026-11-20T13:55:40.963",
    "sources": [
-    "RE/MAX",
-    "idealista"
+    "RE/MAX"
    ],
    "title": "Venda apartamento t2 almada caparica e trafaria",
    "typology": 2
@@ -3045,5 +2722,5 @@
    "typology": 2
   }
  ],
- "updated": "2026-12-14T17:54:25+00:00"
+ "updated": "2026-12-15T14:19:48+00:00"
 }
